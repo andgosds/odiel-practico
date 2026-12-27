@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+pillow>=10.1,<15
+scikit-image>=0.25,<1
+matplotlib>=3.8,<4
+jupyterlab>=4,<5
+ipykernel>=6,<8

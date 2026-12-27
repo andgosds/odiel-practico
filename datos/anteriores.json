@@ -1,0 +1,265 @@
+[
+ {
+  "id": "T05-1200",
+  "tramo": "T05",
+  "fila": 1200,
+  "columna": 131,
+  "trazos": [
+   [
+    [
+     15,
+     97
+    ],
+    [
+     22,
+     98
+    ],
+    [
+     27,
+     99
+    ],
+    [
+     33,
+     99
+    ],
+    [
+     41,
+     96
+    ],
+    [
+     49,
+     95
+    ],
+    [
+     55,
+     95
+    ],
+    [
+     60,
+     93
+    ],
+    [
+     66,
+     93
+    ],
+    [
+     71,
+     94
+    ],
+    [
+     78,
+     94
+    ],
+    [
+     85,
+     96
+    ],
+    [
+     92,
+     96
+    ],
+    [
+     99,
+     95
+    ],
+    [
+     113,
+     93
+    ],
+    [
+     116,
+     96
+    ],
+    [
+     123,
+     95
+    ],
+    [
+     130,
+     95
+    ],
+    [
+     137,
+     93
+    ],
+    [
+     143,
+     92
+    ],
+    [
+     151,
+     92
+    ],
+    [
+     157,
+     94
+    ],
+    [
+     164,
+     97
+    ],
+    [
+     170,
+     97
+    ],
+    [
+     180,
+     98
+    ],
+    [
+     187,
+     99
+    ],
+    [
+     192,
+     98
+    ],
+    [
+     202,
+     99
+    ],
+    [
+     210,
+     97
+    ],
+    [
+     229,
+     97
+    ],
+    [
+     237,
+     98
+    ],
+    [
+     241,
+     98
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     222,
+     170
+    ],
+    [
+     255,
+     170
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     222,
+     255
+    ]
+   ]
+  ],
+  "nota": "Línea transversal entre dos marcas blancas. Posible junta: confirmar en campo.",
+  "pixeles_validos": 48916,
+  "pixeles_fisura": 738,
+  "particion": "val",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T01-11040",
+  "tramo": "T01",
+  "fila": 11040,
+  "columna": 128,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     194,
+     0
+    ],
+    [
+     229,
+     0
+    ],
+    [
+     229,
+     255
+    ],
+    [
+     194,
+     255
+    ]
+   ],
+   [
+    [
+     214,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     55
+    ],
+    [
+     214,
+     55
+    ]
+   ],
+   [
+    [
+     215,
+     161
+    ],
+    [
+     255,
+     161
+    ],
+    [
+     255,
+     205
+    ],
+    [
+     215,
+     205
+    ]
+   ]
+  ],
+  "nota": "Señales pintadas y cambio de tono sin fisura evidente.",
+  "pixeles_validos": 41262,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T05-650",
+  "tramo": "T05",
+  "fila": 650,
+  "columna": 130,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     222,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     45
+    ],
+    [
+     222,
+     45
+    ]
+   ]
+  ],
+  "nota": "Pavimento claro sin fisura visible.",
+  "pixeles_validos": 49636,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "recortar_al_firme": true
+ }
+]

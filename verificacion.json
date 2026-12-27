@@ -1,0 +1,64 @@
+{
+  "cuadernos": {
+    "01-proyecto-completo-odiel.ipynb": {
+      "celdas": 46,
+      "codigo": 21,
+      "figuras": 17,
+      "graficas_en_markdown": 1,
+      "errores": 0,
+      "sha256": "43f5edda3c691ee81d67b72fb80b247fe153caa058ea2d176a13104e027de787",
+      "html_sha256": "d0b78a6184060ce746f7dc90b97a0cc364eef95dd64e7a550eb0f204a5e99e4d"
+    },
+    "02-anotacion-asistida-por-ia.ipynb": {
+      "celdas": 30,
+      "codigo": 12,
+      "figuras": 10,
+      "graficas_en_markdown": 1,
+      "errores": 0,
+      "sha256": "0ca5a96b2bce6c5b7aab618ce2d10120c8bf20ea8c0f8a4de440508db2f6e209",
+      "html_sha256": "62fcf851c5c9a75a1bb0b901516279fc5269faa8a16f8dd9b34b2c2d7e5f946a"
+    }
+  },
+  "particiones": {
+    "train": 54,
+    "val": 22,
+    "test": 23
+  },
+  "fecha": "2026-12-27",
+  "mascaras_y_zonas_reconstruidas": 99,
+  "fotos_verificadas": 99,
+  "T03_excluido": true,
+  "ensayos_individuales_contrastados": 13,
+  "validacion": {
+    "umbral": 0.35,
+    "dice": 0.7277987082884823,
+    "mae": 0.09065949572078101,
+    "mae_pos": 0.18131899144156202,
+    "falsos": 0.0,
+    "controles": 0,
+    "J": 0.6839407787337197
+  },
+  "prueba": {
+    "dice": 0.7407195888063963,
+    "mae": 0.09888534169252418,
+    "mae_pos": 0.10840787464428997,
+    "falsos": 0.9734683631965767,
+    "controles": 1,
+    "J": 0.6943841133147616
+  },
+  "tramos": [
+    "T01",
+    "T02",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08"
+  ],
+  "metros_de_recorrido": 663.26288814863,
+  "metros_candidatos": 137.56386206291668,
+  "modo_guiado": "Ejecutado completo en ambos cuadernos. Inspección visual de salidas y de las versiones HTML.",
+  "opcionales": "Prueba de una época de ajuste con 12 recortes y semilla 42. Los historiales de 40 épocas y las máscaras de las siete tiras proceden de las ejecuciones anteriores del piloto.",
+  "limites": "Referencias provisionales, sin comprobación técnica de campo. Simulación económica.",
+  "todo_ok": true
+}

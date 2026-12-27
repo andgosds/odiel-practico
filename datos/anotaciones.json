@@ -1,0 +1,10966 @@
+[
+ {
+  "id": "T01-1016",
+  "tramo": "T01",
+  "fila": 1016,
+  "columna": 148,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     155,
+     0
+    ],
+    [
+     201,
+     0
+    ],
+    [
+     201,
+     255
+    ],
+    [
+     155,
+     255
+    ]
+   ],
+   [
+    [
+     205,
+     48
+    ],
+    [
+     230,
+     48
+    ],
+    [
+     230,
+     114
+    ],
+    [
+     205,
+     114
+    ]
+   ],
+   [
+    [
+     208,
+     140
+    ],
+    [
+     230,
+     140
+    ],
+    [
+     230,
+     188
+    ],
+    [
+     208,
+     188
+    ]
+   ],
+   [
+    [
+     230,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     230,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra vertical de un poste y dos sombras de ramas a la derecha.",
+  "pixeles_validos": 34655,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-1284",
+  "tramo": "T01",
+  "fila": 1284,
+  "columna": 146,
+  "trazos": [
+   [
+    [
+     16,
+     135
+    ],
+    [
+     24,
+     133
+    ],
+    [
+     28,
+     130
+    ],
+    [
+     32,
+     132
+    ],
+    [
+     36,
+     132
+    ],
+    [
+     40,
+     136
+    ],
+    [
+     44,
+     138
+    ],
+    [
+     48,
+     137
+    ],
+    [
+     56,
+     139
+    ],
+    [
+     68,
+     135
+    ],
+    [
+     72,
+     137
+    ],
+    [
+     76,
+     135
+    ],
+    [
+     84,
+     137
+    ],
+    [
+     96,
+     134
+    ],
+    [
+     100,
+     136
+    ],
+    [
+     104,
+     135
+    ],
+    [
+     108,
+     136
+    ],
+    [
+     124,
+     135
+    ],
+    [
+     132,
+     136
+    ],
+    [
+     144,
+     132
+    ],
+    [
+     148,
+     133
+    ],
+    [
+     155,
+     132
+    ]
+   ],
+   [
+    [
+     204,
+     127
+    ],
+    [
+     216,
+     130
+    ],
+    [
+     228,
+     133
+    ],
+    [
+     236,
+     136
+    ],
+    [
+     239,
+     138
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     156,
+     0
+    ],
+    [
+     201,
+     0
+    ],
+    [
+     201,
+     255
+    ],
+    [
+     156,
+     255
+    ]
+   ],
+   [
+    [
+     210,
+     24
+    ],
+    [
+     256,
+     24
+    ],
+    [
+     256,
+     104
+    ],
+    [
+     242,
+     96
+    ],
+    [
+     224,
+     84
+    ],
+    [
+     210,
+     60
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal izquierda que se pierde en una sombra vertical y reaparece inclinada a la derecha; se excluye la sombra. Posible junta: confirmar en campo.",
+  "pixeles_validos": 38143,
+  "pixeles_fisura": 634,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-2290",
+  "tramo": "T01",
+  "fila": 2290,
+  "columna": 173,
+  "trazos": [
+   [
+    [
+     26,
+     130
+    ],
+    [
+     30,
+     130
+    ],
+    [
+     34,
+     125
+    ],
+    [
+     42,
+     123
+    ],
+    [
+     50,
+     123
+    ],
+    [
+     54,
+     121
+    ],
+    [
+     66,
+     123
+    ],
+    [
+     82,
+     121
+    ],
+    [
+     86,
+     122
+    ],
+    [
+     106,
+     116
+    ],
+    [
+     110,
+     119
+    ],
+    [
+     118,
+     119
+    ],
+    [
+     122,
+     117
+    ],
+    [
+     126,
+     119
+    ],
+    [
+     134,
+     120
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     0,
+     112
+    ],
+    [
+     24,
+     112
+    ],
+    [
+     24,
+     202
+    ],
+    [
+     0,
+     202
+    ]
+   ],
+   [
+    [
+     136,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     136,
+     255
+    ]
+   ],
+   [
+    [
+     96,
+     72
+    ],
+    [
+     136,
+     72
+    ],
+    [
+     136,
+     102
+    ],
+    [
+     110,
+     96
+    ],
+    [
+     98,
+     84
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal izquierda; se excluyen una sombra vertical, una rama de sombra y una franja de borde. Posible junta: confirmar en campo.",
+  "pixeles_validos": 25112,
+  "pixeles_fisura": 390,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-4287",
+  "tramo": "T01",
+  "fila": 4287,
+  "columna": 144,
+  "trazos": [
+   [
+    [
+     16,
+     109
+    ],
+    [
+     20,
+     108
+    ],
+    [
+     24,
+     109
+    ],
+    [
+     28,
+     114
+    ],
+    [
+     40,
+     116
+    ],
+    [
+     48,
+     121
+    ],
+    [
+     52,
+     117
+    ],
+    [
+     56,
+     116
+    ],
+    [
+     72,
+     116
+    ],
+    [
+     80,
+     119
+    ],
+    [
+     84,
+     118
+    ],
+    [
+     96,
+     119
+    ],
+    [
+     104,
+     121
+    ],
+    [
+     108,
+     120
+    ],
+    [
+     116,
+     122
+    ],
+    [
+     124,
+     122
+    ],
+    [
+     128,
+     119
+    ],
+    [
+     132,
+     123
+    ],
+    [
+     136,
+     125
+    ],
+    [
+     146,
+     124
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     148,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     148,
+     255
+    ]
+   ],
+   [
+    [
+     100,
+     236
+    ],
+    [
+     122,
+     236
+    ],
+    [
+     122,
+     256
+    ],
+    [
+     100,
+     256
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que se pierde en una sombra vertical; se excluye la sombra. Posible junta: confirmar en campo.",
+  "pixeles_validos": 29476,
+  "pixeles_fisura": 473,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-6500",
+  "tramo": "T01",
+  "fila": 6500,
+  "columna": 130,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     160,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     160,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento sin línea de fractura visible; sombra vertical en el borde derecho.",
+  "pixeles_validos": 32256,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T01-8300",
+  "tramo": "T01",
+  "fila": 8300,
+  "columna": 129,
+  "trazos": [
+   [
+    [
+     30,
+     148
+    ],
+    [
+     40,
+     147
+    ],
+    [
+     50,
+     149
+    ],
+    [
+     60,
+     148
+    ],
+    [
+     70,
+     150
+    ],
+    [
+     80,
+     149
+    ],
+    [
+     90,
+     151
+    ],
+    [
+     100,
+     152
+    ],
+    [
+     110,
+     151
+    ],
+    [
+     120,
+     153
+    ],
+    [
+     130,
+     152
+    ],
+    [
+     140,
+     154
+    ],
+    [
+     150,
+     153
+    ],
+    [
+     160,
+     154
+    ],
+    [
+     170,
+     153
+    ],
+    [
+     173,
+     152
+    ],
+    [
+     216,
+     154
+    ],
+    [
+     225,
+     152
+    ],
+    [
+     235,
+     153
+    ],
+    [
+     245,
+     151
+    ],
+    [
+     250,
+     152
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     174,
+     0
+    ],
+    [
+     216,
+     0
+    ],
+    [
+     216,
+     255
+    ],
+    [
+     174,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura y queda oculta por la sombra vertical.",
+  "pixeles_validos": 40544,
+  "pixeles_fisura": 552,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T01-10014",
+  "tramo": "T01",
+  "fila": 10014,
+  "columna": 129,
+  "trazos": [
+   [
+    [
+     16,
+     141
+    ],
+    [
+     20,
+     144
+    ],
+    [
+     32,
+     139
+    ],
+    [
+     44,
+     141
+    ],
+    [
+     56,
+     139
+    ],
+    [
+     64,
+     140
+    ],
+    [
+     72,
+     135
+    ],
+    [
+     76,
+     134
+    ],
+    [
+     84,
+     140
+    ],
+    [
+     88,
+     140
+    ],
+    [
+     100,
+     137
+    ],
+    [
+     104,
+     133
+    ],
+    [
+     136,
+     132
+    ],
+    [
+     148,
+     127
+    ],
+    [
+     152,
+     131
+    ],
+    [
+     156,
+     133
+    ],
+    [
+     160,
+     133
+    ],
+    [
+     168,
+     126
+    ],
+    [
+     176,
+     126
+    ],
+    [
+     180,
+     124
+    ],
+    [
+     189,
+     124
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     189,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     189,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que asciende hacia la derecha y se pierde en una sombra lateral; se excluye la sombra.",
+  "pixeles_validos": 38752,
+  "pixeles_fisura": 625,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-10568",
+  "tramo": "T01",
+  "fila": 10568,
+  "columna": 128,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     193,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     193,
+     255
+    ]
+   ],
+   [
+    [
+     152,
+     64
+    ],
+    [
+     170,
+     68
+    ],
+    [
+     193,
+     94
+    ],
+    [
+     193,
+     116
+    ],
+    [
+     172,
+     106
+    ],
+    [
+     152,
+     86
+    ]
+   ],
+   [
+    [
+     0,
+     22
+    ],
+    [
+     62,
+     22
+    ],
+    [
+     62,
+     104
+    ],
+    [
+     0,
+     104
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra vertical derecha, una rama de sombra y una zona sombreada superior izquierda.",
+  "pixeles_validos": 34519,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-11040",
+  "tramo": "T01",
+  "fila": 11040,
+  "columna": 128,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     194,
+     0
+    ],
+    [
+     229,
+     0
+    ],
+    [
+     229,
+     255
+    ],
+    [
+     194,
+     255
+    ]
+   ],
+   [
+    [
+     214,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     55
+    ],
+    [
+     214,
+     55
+    ]
+   ],
+   [
+    [
+     215,
+     161
+    ],
+    [
+     255,
+     161
+    ],
+    [
+     255,
+     205
+    ],
+    [
+     215,
+     205
+    ]
+   ]
+  ],
+  "nota": "Fragmento de fisura en las filas 0-5, dentro del margen excluido; resto sin fisura evidente. Señales pintadas y cambio de tono.",
+  "pixeles_validos": 41262,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T01-11504",
+  "tramo": "T01",
+  "fila": 11504,
+  "columna": 128,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     190,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     190,
+     255
+    ]
+   ],
+   [
+    [
+     158,
+     148
+    ],
+    [
+     188,
+     148
+    ],
+    [
+     190,
+     165
+    ],
+    [
+     186,
+     178
+    ],
+    [
+     170,
+     174
+    ],
+    [
+     158,
+     160
+    ]
+   ],
+   [
+    [
+     60,
+     10
+    ],
+    [
+     78,
+     10
+    ],
+    [
+     78,
+     38
+    ],
+    [
+     60,
+     38
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra vertical y una rama de sombra inferior.",
+  "pixeles_validos": 37746,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-11760",
+  "tramo": "T01",
+  "fila": 11760,
+  "columna": 128,
+  "trazos": [
+   [
+    [
+     15,
+     100
+    ],
+    [
+     24,
+     100
+    ],
+    [
+     27,
+     99
+    ],
+    [
+     32,
+     100
+    ],
+    [
+     42,
+     100
+    ],
+    [
+     49,
+     99
+    ],
+    [
+     55,
+     99
+    ],
+    [
+     59,
+     99
+    ],
+    [
+     63,
+     100
+    ],
+    [
+     65,
+     97
+    ],
+    [
+     68,
+     95
+    ],
+    [
+     77,
+     95
+    ],
+    [
+     81,
+     95
+    ],
+    [
+     90,
+     99
+    ],
+    [
+     96,
+     99
+    ],
+    [
+     101,
+     96
+    ],
+    [
+     106,
+     95
+    ],
+    [
+     110,
+     93
+    ],
+    [
+     114,
+     93
+    ],
+    [
+     123,
+     94
+    ],
+    [
+     130,
+     93
+    ],
+    [
+     139,
+     93
+    ],
+    [
+     149,
+     93
+    ],
+    [
+     151,
+     95
+    ],
+    [
+     158,
+     95
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     193,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     193,
+     255
+    ]
+   ],
+   [
+    [
+     155,
+     82
+    ],
+    [
+     194,
+     70
+    ],
+    [
+     194,
+     161
+    ],
+    [
+     163,
+     99
+    ]
+   ],
+   [
+    [
+     0,
+     155
+    ],
+    [
+     40,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Trazo fino entre dos sombras. El extremo derecho se pierde en la oscuridad.",
+  "pixeles_validos": 37522,
+  "pixeles_fisura": 479,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T01-12384",
+  "tramo": "T01",
+  "fila": 12384,
+  "columna": 127,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     195,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     201,
+     255
+    ],
+    [
+     201,
+     128
+    ],
+    [
+     198,
+     100
+    ],
+    [
+     176,
+     92
+    ],
+    [
+     165,
+     72
+    ],
+    [
+     172,
+     60
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra vertical y una rama de sombra.",
+  "pixeles_validos": 39378,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-1807",
+  "tramo": "T02",
+  "fila": 1807,
+  "columna": 130,
+  "trazos": [
+   [
+    [
+     18,
+     114
+    ],
+    [
+     26,
+     117
+    ],
+    [
+     34,
+     116
+    ],
+    [
+     38,
+     118
+    ],
+    [
+     46,
+     119
+    ],
+    [
+     62,
+     116
+    ],
+    [
+     66,
+     116
+    ],
+    [
+     74,
+     119
+    ],
+    [
+     78,
+     117
+    ],
+    [
+     82,
+     120
+    ],
+    [
+     86,
+     118
+    ],
+    [
+     90,
+     121
+    ],
+    [
+     102,
+     119
+    ],
+    [
+     110,
+     124
+    ],
+    [
+     118,
+     126
+    ],
+    [
+     122,
+     124
+    ],
+    [
+     134,
+     124
+    ],
+    [
+     140,
+     120
+    ],
+    [
+     144,
+     120
+    ],
+    [
+     148,
+     120
+    ],
+    [
+     152,
+     121
+    ],
+    [
+     156,
+     120
+    ],
+    [
+     160,
+     120
+    ],
+    [
+     164,
+     120
+    ],
+    [
+     168,
+     121
+    ],
+    [
+     170,
+     122
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   [
+    [
+     172,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     172,
+     255
+    ]
+   ],
+   [
+    [
+     138,
+     134
+    ],
+    [
+     172,
+     132
+    ],
+    [
+     172,
+     176
+    ],
+    [
+     160,
+     168
+    ],
+    [
+     138,
+     150
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura blanca y se pierde en una sombra lateral con una rama diagonal; se excluyen ambas. Posible junta: confirmar en campo.",
+  "pixeles_validos": 33234,
+  "pixeles_fisura": 542,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-2880",
+  "tramo": "T02",
+  "fila": 2880,
+  "columna": 132,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     178,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     178,
+     255
+    ]
+   ]
+  ],
+  "nota": "Marcas blancas, pequeñas motas y sombra lateral.",
+  "pixeles_validos": 36288,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T02-4560",
+  "tramo": "T02",
+  "fila": 4560,
+  "columna": 128,
+  "trazos": [
+   [
+    [
+     44,
+     54
+    ],
+    [
+     49,
+     53
+    ],
+    [
+     54,
+     50
+    ],
+    [
+     58,
+     45
+    ],
+    [
+     68,
+     44
+    ],
+    [
+     73,
+     44
+    ],
+    [
+     81,
+     44
+    ],
+    [
+     87,
+     41
+    ],
+    [
+     94,
+     40
+    ],
+    [
+     101,
+     43
+    ],
+    [
+     106,
+     43
+    ],
+    [
+     110,
+     40
+    ],
+    [
+     119,
+     38
+    ],
+    [
+     123,
+     38
+    ],
+    [
+     127,
+     35
+    ],
+    [
+     132,
+     36
+    ],
+    [
+     139,
+     38
+    ],
+    [
+     148,
+     38
+    ],
+    [
+     152,
+     37
+    ],
+    [
+     158,
+     39
+    ],
+    [
+     161,
+     39
+    ],
+    [
+     165,
+     36
+    ],
+    [
+     171,
+     35
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     173,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     173,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     32
+    ],
+    [
+     43,
+     32
+    ],
+    [
+     43,
+     63
+    ],
+    [
+     0,
+     63
+    ]
+   ],
+   [
+    [
+     131,
+     140
+    ],
+    [
+     173,
+     138
+    ],
+    [
+     179,
+     190
+    ]
+   ]
+  ],
+  "nota": "Trazo irregular ascendente sobre una marca blanca. Inicio difuso a la izquierda.",
+  "pixeles_validos": 33312,
+  "pixeles_fisura": 458,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T02-5560",
+  "tramo": "T02",
+  "fila": 5560,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     16,
+     116
+    ],
+    [
+     20,
+     115
+    ],
+    [
+     24,
+     120
+    ],
+    [
+     28,
+     121
+    ],
+    [
+     32,
+     121
+    ],
+    [
+     36,
+     119
+    ],
+    [
+     40,
+     125
+    ],
+    [
+     52,
+     129
+    ],
+    [
+     64,
+     129
+    ],
+    [
+     84,
+     122
+    ],
+    [
+     92,
+     123
+    ],
+    [
+     108,
+     118
+    ],
+    [
+     120,
+     118
+    ],
+    [
+     124,
+     116
+    ],
+    [
+     128,
+     116
+    ],
+    [
+     136,
+     119
+    ],
+    [
+     148,
+     121
+    ],
+    [
+     154,
+     119
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     156,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     156,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     140
+    ],
+    [
+     100,
+     140
+    ],
+    [
+     100,
+     215
+    ],
+    [
+     80,
+     215
+    ],
+    [
+     80,
+     256
+    ],
+    [
+     0,
+     256
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     35,
+     0
+    ],
+    [
+     35,
+     38
+    ],
+    [
+     0,
+     38
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que se pierde en una sombra lateral; se excluyen la sombra, la vegetación y una tapa en el borde inferior izquierdo. Confirmar en campo.",
+  "pixeles_validos": 22880,
+  "pixeles_fisura": 505,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-7400",
+  "tramo": "T02",
+  "fila": 7400,
+  "columna": 128,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     140,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     140,
+     255
+    ]
+   ]
+  ],
+  "nota": "Control con sombras de ramas junto al margen.",
+  "pixeles_validos": 27776,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T02-9008",
+  "tramo": "T02",
+  "fila": 9008,
+  "columna": 131,
+  "trazos": [],
+  "exclusiones": [],
+  "nota": "Pavimento uniforme en zona sombreada, con marcas blancas; sin fisura visible.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-10768",
+  "tramo": "T02",
+  "fila": 10768,
+  "columna": 130,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     166,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     166,
+     255
+    ]
+   ],
+   [
+    [
+     135,
+     235
+    ],
+    [
+     154,
+     235
+    ],
+    [
+     154,
+     256
+    ],
+    [
+     135,
+     256
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluye la sombra vertical y un resto oscuro inferior.",
+  "pixeles_validos": 33500,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-11038",
+  "tramo": "T02",
+  "fila": 11038,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     16,
+     133
+    ],
+    [
+     28,
+     131
+    ],
+    [
+     32,
+     136
+    ],
+    [
+     40,
+     131
+    ],
+    [
+     48,
+     128
+    ],
+    [
+     52,
+     131
+    ],
+    [
+     60,
+     129
+    ],
+    [
+     68,
+     130
+    ],
+    [
+     84,
+     129
+    ],
+    [
+     92,
+     130
+    ],
+    [
+     96,
+     129
+    ],
+    [
+     100,
+     131
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     120,
+     130
+    ],
+    [
+     126,
+     132
+    ],
+    [
+     132,
+     134
+    ],
+    [
+     138,
+     137
+    ],
+    [
+     140,
+     138
+    ],
+    [
+     148,
+     138
+    ],
+    [
+     152,
+     140
+    ],
+    [
+     160,
+     139
+    ],
+    [
+     166,
+     140
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     167,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     167,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura blanca y se pierde en una sombra lateral; se excluye la sombra. Posible junta: confirmar en campo.",
+  "pixeles_validos": 33824,
+  "pixeles_fisura": 535,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-14394",
+  "tramo": "T02",
+  "fila": 14394,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     18,
+     127
+    ],
+    [
+     22,
+     127
+    ],
+    [
+     26,
+     131
+    ],
+    [
+     30,
+     132
+    ],
+    [
+     38,
+     130
+    ],
+    [
+     42,
+     133
+    ],
+    [
+     50,
+     134
+    ],
+    [
+     54,
+     133
+    ],
+    [
+     58,
+     130
+    ],
+    [
+     62,
+     131
+    ],
+    [
+     66,
+     136
+    ],
+    [
+     74,
+     137
+    ],
+    [
+     78,
+     137
+    ],
+    [
+     82,
+     134
+    ],
+    [
+     90,
+     134
+    ],
+    [
+     94,
+     136
+    ],
+    [
+     98,
+     135
+    ],
+    [
+     114,
+     136
+    ],
+    [
+     118,
+     133
+    ],
+    [
+     134,
+     133
+    ],
+    [
+     138,
+     137
+    ],
+    [
+     142,
+     134
+    ],
+    [
+     154,
+     132
+    ],
+    [
+     158,
+     135
+    ],
+    [
+     162,
+     136
+    ],
+    [
+     172,
+     135
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     173,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     173,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura blanca y se pierde en una sombra lateral; se excluye la sombra. Posible junta: confirmar en campo.",
+  "pixeles_validos": 35168,
+  "pixeles_fisura": 560,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-14650",
+  "tramo": "T02",
+  "fila": 14650,
+  "columna": 133,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     173,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     173,
+     255
+    ]
+   ],
+   [
+    [
+     18,
+     198
+    ],
+    [
+     40,
+     198
+    ],
+    [
+     40,
+     220
+    ],
+    [
+     18,
+     220
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluye la sombra vertical derecha.",
+  "pixeles_validos": 34639,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-15500",
+  "tramo": "T02",
+  "fila": 15500,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     14,
+     54
+    ],
+    [
+     25,
+     55
+    ],
+    [
+     35,
+     53
+    ],
+    [
+     45,
+     54
+    ],
+    [
+     55,
+     53
+    ],
+    [
+     65,
+     54
+    ],
+    [
+     75,
+     53
+    ],
+    [
+     85,
+     55
+    ],
+    [
+     95,
+     54
+    ],
+    [
+     105,
+     53
+    ],
+    [
+     115,
+     54
+    ],
+    [
+     125,
+     52
+    ],
+    [
+     135,
+     53
+    ],
+    [
+     145,
+     54
+    ],
+    [
+     155,
+     53
+    ],
+    [
+     165,
+     54
+    ],
+    [
+     173,
+     55
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     176,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     176,
+     255
+    ]
+   ]
+  ],
+  "nota": "Trazo horizontal fino que atraviesa la marca discontinua.",
+  "pixeles_validos": 35840,
+  "pixeles_fisura": 515,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T02-17408",
+  "tramo": "T02",
+  "fila": 17408,
+  "columna": 128,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     170,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     170,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen las sombras de ramas de la franja derecha.",
+  "pixeles_validos": 34496,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-242",
+  "tramo": "T04",
+  "fila": 242,
+  "columna": 134,
+  "trazos": [
+   [
+    [
+     16,
+     136
+    ],
+    [
+     24,
+     136
+    ],
+    [
+     32,
+     137
+    ],
+    [
+     40,
+     138
+    ],
+    [
+     46,
+     138
+    ],
+    [
+     52,
+     136
+    ],
+    [
+     58,
+     135
+    ],
+    [
+     64,
+     134
+    ],
+    [
+     70,
+     134
+    ],
+    [
+     76,
+     135
+    ],
+    [
+     82,
+     137
+    ],
+    [
+     88,
+     139
+    ],
+    [
+     94,
+     138
+    ],
+    [
+     100,
+     135
+    ],
+    [
+     106,
+     134
+    ],
+    [
+     112,
+     134
+    ],
+    [
+     117,
+     132
+    ],
+    [
+     122,
+     131
+    ],
+    [
+     126,
+     130
+    ],
+    [
+     132,
+     130
+    ],
+    [
+     136,
+     130
+    ],
+    [
+     140,
+     131
+    ],
+    [
+     148,
+     133
+    ],
+    [
+     156,
+     133
+    ],
+    [
+     160,
+     136
+    ],
+    [
+     164,
+     137
+    ],
+    [
+     168,
+     133
+    ],
+    [
+     177,
+     131
+    ]
+   ],
+   [
+    [
+     218,
+     133
+    ],
+    [
+     226,
+     130
+    ],
+    [
+     230,
+     131
+    ],
+    [
+     234,
+     130
+    ],
+    [
+     239,
+     132
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     178,
+     0
+    ],
+    [
+     217,
+     0
+    ],
+    [
+     217,
+     255
+    ],
+    [
+     178,
+     255
+    ]
+   ],
+   [
+    [
+     217,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     124
+    ],
+    [
+     250,
+     122
+    ],
+    [
+     242,
+     120
+    ],
+    [
+     234,
+     122
+    ],
+    [
+     226,
+     125
+    ],
+    [
+     217,
+     124
+    ]
+   ],
+   [
+    [
+     217,
+     138
+    ],
+    [
+     224,
+     135
+    ],
+    [
+     232,
+     134
+    ],
+    [
+     240,
+     135
+    ],
+    [
+     240,
+     255
+    ],
+    [
+     217,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura blanca y reaparece tras una sombra vertical; se excluyen la sombra y dos franjas oblicuas oscuras a la derecha. Posible junta: confirmar en campo.",
+  "pixeles_validos": 36541,
+  "pixeles_fisura": 632,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-4894",
+  "tramo": "T04",
+  "fila": 4894,
+  "columna": 131,
+  "trazos": [
+   [
+    [
+     16,
+     107
+    ],
+    [
+     20,
+     103
+    ],
+    [
+     24,
+     102
+    ],
+    [
+     28,
+     104
+    ],
+    [
+     44,
+     105
+    ],
+    [
+     48,
+     109
+    ],
+    [
+     60,
+     117
+    ],
+    [
+     68,
+     116
+    ],
+    [
+     72,
+     118
+    ],
+    [
+     76,
+     117
+    ],
+    [
+     88,
+     118
+    ],
+    [
+     92,
+     120
+    ],
+    [
+     100,
+     120
+    ],
+    [
+     104,
+     118
+    ],
+    [
+     108,
+     120
+    ],
+    [
+     116,
+     117
+    ],
+    [
+     124,
+     120
+    ],
+    [
+     136,
+     121
+    ],
+    [
+     140,
+     124
+    ],
+    [
+     144,
+     121
+    ],
+    [
+     152,
+     121
+    ],
+    [
+     160,
+     123
+    ],
+    [
+     164,
+     122
+    ],
+    [
+     168,
+     125
+    ],
+    [
+     182,
+     126
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     184,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     184,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura blanca y se pierde en una sombra lateral; se excluye la sombra. Posible junta: confirmar en campo.",
+  "pixeles_validos": 37632,
+  "pixeles_fisura": 605,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-5520",
+  "tramo": "T04",
+  "fila": 5520,
+  "columna": 130,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     226,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     226,
+     255
+    ]
+   ],
+   [
+    [
+     189,
+     44
+    ],
+    [
+     230,
+     54
+    ],
+    [
+     231,
+     159
+    ]
+   ]
+  ],
+  "nota": "Firme con franja de pintura y sombra en un borde.",
+  "pixeles_validos": 45324,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T04-6240",
+  "tramo": "T04",
+  "fila": 6240,
+  "columna": 127,
+  "trazos": [
+   [
+    [
+     16,
+     80
+    ],
+    [
+     23,
+     79
+    ],
+    [
+     32,
+     80
+    ],
+    [
+     39,
+     80
+    ],
+    [
+     43,
+     77
+    ],
+    [
+     51,
+     76
+    ],
+    [
+     54,
+     73
+    ],
+    [
+     60,
+     72
+    ],
+    [
+     65,
+     70
+    ],
+    [
+     70,
+     64
+    ],
+    [
+     78,
+     63
+    ],
+    [
+     82,
+     58
+    ],
+    [
+     87,
+     56
+    ],
+    [
+     92,
+     57
+    ],
+    [
+     97,
+     57
+    ],
+    [
+     103,
+     55
+    ],
+    [
+     110,
+     54
+    ],
+    [
+     116,
+     55
+    ],
+    [
+     120,
+     53
+    ],
+    [
+     128,
+     53
+    ],
+    [
+     132,
+     52
+    ],
+    [
+     139,
+     53
+    ],
+    [
+     148,
+     53
+    ],
+    [
+     153,
+     54
+    ],
+    [
+     158,
+     52
+    ],
+    [
+     166,
+     52
+    ],
+    [
+     171,
+     51
+    ],
+    [
+     184,
+     51
+    ],
+    [
+     193,
+     50
+    ],
+    [
+     201,
+     50
+    ],
+    [
+     209,
+     50
+    ],
+    [
+     216,
+     50
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     219,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     219,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     59
+    ],
+    [
+     23,
+     59
+    ],
+    [
+     23,
+     107
+    ],
+    [
+     0,
+     107
+    ]
+   ]
+  ],
+  "nota": "Trazo escalonado que cruza la pintura. Margen izquierdo poco legible.",
+  "pixeles_validos": 45080,
+  "pixeles_fisura": 662,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T04-6512",
+  "tramo": "T04",
+  "fila": 6512,
+  "columna": 128,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     231,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     231,
+     255
+    ]
+   ],
+   [
+    [
+     203,
+     58
+    ],
+    [
+     221,
+     62
+    ],
+    [
+     233,
+     88
+    ],
+    [
+     233,
+     112
+    ],
+    [
+     220,
+     108
+    ],
+    [
+     204,
+     86
+    ],
+    [
+     202,
+     70
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra lateral y una rama.",
+  "pixeles_validos": 47096,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-7400",
+  "tramo": "T04",
+  "fila": 7400,
+  "columna": 129,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     192,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     192,
+     255
+    ]
+   ]
+  ],
+  "nota": "Firme uniforme con pintura y sombra lateral.",
+  "pixeles_validos": 39424,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T04-7920",
+  "tramo": "T04",
+  "fila": 7920,
+  "columna": 128,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     184,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     184,
+     255
+    ]
+   ],
+   [
+    [
+     172,
+     0
+    ],
+    [
+     206,
+     0
+    ],
+    [
+     222,
+     46
+    ],
+    [
+     184,
+     46
+    ]
+   ],
+   [
+    [
+     172,
+     184
+    ],
+    [
+     212,
+     184
+    ],
+    [
+     222,
+     232
+    ],
+    [
+     184,
+     232
+    ],
+    [
+     174,
+     204
+    ]
+   ]
+  ],
+  "nota": "Pavimento uniforme con pintura; se excluyen la sombra vertical y sus ramas laterales.",
+  "pixeles_validos": 37146,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-9200",
+  "tramo": "T04",
+  "fila": 9200,
+  "columna": 126,
+  "trazos": [
+   [
+    [
+     15,
+     103
+    ],
+    [
+     25,
+     105
+    ],
+    [
+     35,
+     104
+    ],
+    [
+     45,
+     103
+    ],
+    [
+     55,
+     104
+    ],
+    [
+     65,
+     102
+    ],
+    [
+     75,
+     104
+    ],
+    [
+     85,
+     103
+    ],
+    [
+     95,
+     105
+    ],
+    [
+     105,
+     103
+    ],
+    [
+     115,
+     104
+    ],
+    [
+     125,
+     102
+    ],
+    [
+     135,
+     104
+    ],
+    [
+     145,
+     103
+    ],
+    [
+     155,
+     104
+    ],
+    [
+     165,
+     102
+    ],
+    [
+     175,
+     104
+    ],
+    [
+     185,
+     103
+    ],
+    [
+     195,
+     104
+    ],
+    [
+     200,
+     105
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     201,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     201,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     205
+    ],
+    [
+     40,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura transversal casi recta sobre firme rojizo.",
+  "pixeles_validos": 41341,
+  "pixeles_fisura": 611,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T04-10165",
+  "tramo": "T04",
+  "fila": 10165,
+  "columna": 129,
+  "trazos": [
+   [
+    [
+     16,
+     121
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     40,
+     124
+    ],
+    [
+     44,
+     124
+    ],
+    [
+     52,
+     121
+    ],
+    [
+     60,
+     121
+    ],
+    [
+     64,
+     119
+    ],
+    [
+     76,
+     121
+    ],
+    [
+     80,
+     119
+    ],
+    [
+     84,
+     121
+    ],
+    [
+     88,
+     121
+    ],
+    [
+     92,
+     117
+    ],
+    [
+     96,
+     120
+    ],
+    [
+     100,
+     117
+    ],
+    [
+     108,
+     119
+    ],
+    [
+     124,
+     118
+    ],
+    [
+     128,
+     113
+    ],
+    [
+     132,
+     113
+    ],
+    [
+     136,
+     117
+    ],
+    [
+     156,
+     117
+    ],
+    [
+     164,
+     124
+    ],
+    [
+     168,
+     124
+    ],
+    [
+     172,
+     118
+    ],
+    [
+     176,
+     116
+    ],
+    [
+     186,
+     114
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     188,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     188,
+     255
+    ]
+   ],
+   [
+    [
+     160,
+     122
+    ],
+    [
+     188,
+     122
+    ],
+    [
+     188,
+     192
+    ],
+    [
+     182,
+     178
+    ],
+    [
+     172,
+     158
+    ],
+    [
+     160,
+     138
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que pasa junto a la pintura y se pierde en una sombra lateral con una rama; se excluyen ambas. Posible junta: confirmar en campo.",
+  "pixeles_validos": 37369,
+  "pixeles_fisura": 592,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-11541",
+  "tramo": "T04",
+  "fila": 11541,
+  "columna": 132,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     226,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     226,
+     255
+    ]
+   ],
+   [
+    [
+     196,
+     140
+    ],
+    [
+     220,
+     138
+    ],
+    [
+     228,
+     148
+    ],
+    [
+     228,
+     180
+    ],
+    [
+     212,
+     172
+    ],
+    [
+     198,
+     158
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra lateral y una rama.",
+  "pixeles_validos": 46154,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-11963",
+  "tramo": "T04",
+  "fila": 11963,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     16,
+     132
+    ],
+    [
+     20,
+     130
+    ],
+    [
+     32,
+     131
+    ],
+    [
+     36,
+     128
+    ],
+    [
+     44,
+     129
+    ],
+    [
+     48,
+     133
+    ],
+    [
+     60,
+     134
+    ],
+    [
+     64,
+     134
+    ],
+    [
+     80,
+     130
+    ],
+    [
+     92,
+     130
+    ],
+    [
+     112,
+     144
+    ],
+    [
+     124,
+     149
+    ],
+    [
+     128,
+     147
+    ],
+    [
+     144,
+     147
+    ],
+    [
+     148,
+     144
+    ],
+    [
+     152,
+     145
+    ],
+    [
+     156,
+     144
+    ],
+    [
+     160,
+     148
+    ],
+    [
+     172,
+     149
+    ],
+    [
+     184,
+     143
+    ],
+    [
+     187,
+     140
+    ],
+    [
+     190,
+     139
+    ],
+    [
+     193,
+     138
+    ],
+    [
+     196,
+     137
+    ],
+    [
+     200,
+     136
+    ],
+    [
+     202,
+     136
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     224,
+     0
+    ],
+    [
+     251,
+     0
+    ],
+    [
+     251,
+     255
+    ],
+    [
+     224,
+     255
+    ]
+   ],
+   [
+    [
+     196,
+     80
+    ],
+    [
+     230,
+     80
+    ],
+    [
+     230,
+     170
+    ],
+    [
+     218,
+     170
+    ],
+    [
+     209,
+     152
+    ],
+    [
+     205,
+     142
+    ],
+    [
+     202,
+     134
+    ],
+    [
+     197,
+     126
+    ],
+    [
+     196,
+     110
+    ]
+   ]
+  ],
+  "nota": "Fisura ondulada que cruza la pintura blanca y termina en la sombra de un árbol; se excluyen la sombra y su rama diagonal. Confirmar en campo.",
+  "pixeles_validos": 44582,
+  "pixeles_fisura": 680,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-12219",
+  "tramo": "T04",
+  "fila": 12219,
+  "columna": 132,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     222,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     222,
+     255
+    ]
+   ],
+   [
+    [
+     194,
+     52
+    ],
+    [
+     220,
+     40
+    ],
+    [
+     224,
+     48
+    ],
+    [
+     224,
+     104
+    ],
+    [
+     210,
+     100
+    ],
+    [
+     200,
+     84
+    ],
+    [
+     194,
+     68
+    ]
+   ],
+   [
+    [
+     190,
+     244
+    ],
+    [
+     215,
+     244
+    ],
+    [
+     215,
+     256
+    ],
+    [
+     190,
+     256
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra lateral y una rama.",
+  "pixeles_validos": 44828,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T04-12568",
+  "tramo": "T04",
+  "fila": 12568,
+  "columna": 130,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     212,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     212,
+     255
+    ]
+   ],
+   [
+    [
+     180,
+     78
+    ],
+    [
+     198,
+     80
+    ],
+    [
+     214,
+     100
+    ],
+    [
+     214,
+     126
+    ],
+    [
+     196,
+     120
+    ],
+    [
+     180,
+     98
+    ]
+   ]
+  ],
+  "nota": "Pavimento con pictograma de bicicleta y flecha; se excluyen la sombra vertical y una rama diagonal.",
+  "pixeles_validos": 42842,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T05-0",
+  "tramo": "T05",
+  "fila": 0,
+  "columna": 132,
+  "trazos": [],
+  "exclusiones": [],
+  "nota": "Firme claro con señalización discontinua.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T05-256",
+  "tramo": "T05",
+  "fila": 256,
+  "columna": 130,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     142,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     142,
+     255
+    ]
+   ],
+   [
+    [
+     74,
+     220
+    ],
+    [
+     132,
+     220
+    ],
+    [
+     132,
+     256
+    ],
+    [
+     74,
+     256
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra de una barandilla a la derecha y una tapa de registro.",
+  "pixeles_validos": 27044,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T05-650",
+  "tramo": "T05",
+  "fila": 650,
+  "columna": 130,
+  "trazos": [
+   [
+    [
+     16,
+     133
+    ],
+    [
+     24,
+     134
+    ],
+    [
+     32,
+     134
+    ],
+    [
+     40,
+     135
+    ],
+    [
+     46,
+     137
+    ],
+    [
+     52,
+     140
+    ],
+    [
+     60,
+     141
+    ],
+    [
+     68,
+     141
+    ],
+    [
+     74,
+     140
+    ],
+    [
+     80,
+     139
+    ],
+    [
+     86,
+     137
+    ],
+    [
+     92,
+     135
+    ],
+    [
+     98,
+     136
+    ],
+    [
+     104,
+     136
+    ],
+    [
+     110,
+     138
+    ],
+    [
+     114,
+     140
+    ],
+    [
+     120,
+     142
+    ],
+    [
+     126,
+     144
+    ],
+    [
+     132,
+     146
+    ],
+    [
+     138,
+     147
+    ],
+    [
+     148,
+     147
+    ],
+    [
+     160,
+     146
+    ],
+    [
+     168,
+     147
+    ],
+    [
+     176,
+     146
+    ],
+    [
+     184,
+     146
+    ],
+    [
+     192,
+     146
+    ],
+    [
+     200,
+     146
+    ],
+    [
+     208,
+     146
+    ],
+    [
+     216,
+     146
+    ],
+    [
+     224,
+     146
+    ],
+    [
+     232,
+     146
+    ],
+    [
+     236,
+     146
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     222,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     45
+    ],
+    [
+     222,
+     45
+    ]
+   ]
+  ],
+  "nota": "Línea transversal tenue que cruza la pintura y se oscurece hacia la derecha; se excluye la sombra de la esquina superior derecha. Posible junta: confirmar en campo.",
+  "pixeles_validos": 49636,
+  "pixeles_fisura": 724,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T05-912",
+  "tramo": "T05",
+  "fila": 912,
+  "columna": 130,
+  "trazos": [],
+  "exclusiones": [],
+  "nota": "Pavimento uniforme y bien iluminado, con marcas blancas y una mancha clara; sin fisura visible.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T05-1200",
+  "tramo": "T05",
+  "fila": 1200,
+  "columna": 131,
+  "trazos": [
+   [
+    [
+     15,
+     97
+    ],
+    [
+     22,
+     98
+    ],
+    [
+     27,
+     99
+    ],
+    [
+     33,
+     99
+    ],
+    [
+     41,
+     96
+    ],
+    [
+     49,
+     95
+    ],
+    [
+     55,
+     95
+    ],
+    [
+     60,
+     93
+    ],
+    [
+     66,
+     93
+    ],
+    [
+     71,
+     94
+    ],
+    [
+     78,
+     94
+    ],
+    [
+     85,
+     96
+    ],
+    [
+     92,
+     96
+    ],
+    [
+     99,
+     95
+    ],
+    [
+     113,
+     93
+    ],
+    [
+     116,
+     96
+    ],
+    [
+     123,
+     95
+    ],
+    [
+     130,
+     95
+    ],
+    [
+     137,
+     93
+    ],
+    [
+     143,
+     92
+    ],
+    [
+     151,
+     92
+    ],
+    [
+     157,
+     94
+    ],
+    [
+     164,
+     97
+    ],
+    [
+     170,
+     97
+    ],
+    [
+     180,
+     98
+    ],
+    [
+     187,
+     99
+    ],
+    [
+     192,
+     98
+    ],
+    [
+     202,
+     99
+    ],
+    [
+     210,
+     97
+    ],
+    [
+     229,
+     97
+    ],
+    [
+     237,
+     98
+    ],
+    [
+     241,
+     98
+    ]
+   ],
+   [
+    [
+     220,
+     58
+    ],
+    [
+     224,
+     60
+    ],
+    [
+     228,
+     62
+    ],
+    [
+     231,
+     64
+    ],
+    [
+     234,
+     66
+    ],
+    [
+     236,
+     67
+    ],
+    [
+     239,
+     70
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     222,
+     170
+    ],
+    [
+     255,
+     170
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     222,
+     255
+    ]
+   ]
+  ],
+  "nota": "Línea transversal entre dos marcas blancas, con un segundo trazo diagonal en la esquina superior derecha. Posibles juntas o ramas: confirmar en campo.",
+  "pixeles_validos": 48916,
+  "pixeles_fisura": 825,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T05-1550",
+  "tramo": "T05",
+  "fila": 1550,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     13,
+     108
+    ],
+    [
+     25,
+     109
+    ],
+    [
+     35,
+     108
+    ],
+    [
+     45,
+     106
+    ],
+    [
+     55,
+     107
+    ],
+    [
+     65,
+     109
+    ],
+    [
+     75,
+     108
+    ],
+    [
+     85,
+     106
+    ],
+    [
+     95,
+     105
+    ],
+    [
+     105,
+     107
+    ],
+    [
+     115,
+     109
+    ],
+    [
+     125,
+     107
+    ],
+    [
+     135,
+     106
+    ],
+    [
+     145,
+     108
+    ],
+    [
+     155,
+     110
+    ],
+    [
+     165,
+     109
+    ],
+    [
+     175,
+     110
+    ],
+    [
+     185,
+     109
+    ],
+    [
+     195,
+     108
+    ],
+    [
+     205,
+     110
+    ],
+    [
+     212,
+     109
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     214,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     214,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal continua, con una pequeña rama junto a la pintura.",
+  "pixeles_validos": 44352,
+  "pixeles_fisura": 652,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T05-2152",
+  "tramo": "T05",
+  "fila": 2152,
+  "columna": 133,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     214,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     214,
+     255
+    ]
+   ],
+   [
+    [
+     180,
+     155
+    ],
+    [
+     214,
+     155
+    ],
+    [
+     214,
+     235
+    ],
+    [
+     180,
+     235
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra lateral derecha y las ramas de sombra inferiores.",
+  "pixeles_validos": 41598,
+  "pixeles_fisura": 0,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T05-2452",
+  "tramo": "T05",
+  "fila": 2452,
+  "columna": 130,
+  "trazos": [
+   [
+    [
+     16,
+     121
+    ],
+    [
+     24,
+     121
+    ],
+    [
+     32,
+     120
+    ],
+    [
+     40,
+     120
+    ],
+    [
+     44,
+     116
+    ],
+    [
+     48,
+     113
+    ],
+    [
+     56,
+     115
+    ],
+    [
+     64,
+     118
+    ],
+    [
+     72,
+     119
+    ],
+    [
+     80,
+     118
+    ],
+    [
+     88,
+     117
+    ],
+    [
+     96,
+     117
+    ],
+    [
+     104,
+     115
+    ],
+    [
+     112,
+     116
+    ],
+    [
+     120,
+     117
+    ],
+    [
+     128,
+     115
+    ],
+    [
+     140,
+     115
+    ],
+    [
+     148,
+     113
+    ],
+    [
+     160,
+     114
+    ],
+    [
+     172,
+     112
+    ],
+    [
+     184,
+     113
+    ],
+    [
+     196,
+     113
+    ],
+    [
+     204,
+     111
+    ],
+    [
+     213,
+     113
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     214,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     214,
+     255
+    ]
+   ],
+   [
+    [
+     142,
+     34
+    ],
+    [
+     168,
+     42
+    ],
+    [
+     190,
+     58
+    ],
+    [
+     214,
+     74
+    ],
+    [
+     214,
+     98
+    ],
+    [
+     196,
+     90
+    ],
+    [
+     176,
+     76
+    ],
+    [
+     156,
+     54
+    ]
+   ],
+   [
+    [
+     184,
+     8
+    ],
+    [
+     206,
+     8
+    ],
+    [
+     206,
+     34
+    ],
+    [
+     196,
+     28
+    ],
+    [
+     184,
+     14
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura blanca; se excluyen la sombra lateral derecha y dos ramas de sombra. Posible junta: confirmar en campo.",
+  "pixeles_validos": 42483,
+  "pixeles_fisura": 658,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T05-2718",
+  "tramo": "T05",
+  "fila": 2718,
+  "columna": 124,
+  "trazos": [
+   [
+    [
+     16,
+     115
+    ],
+    [
+     20,
+     116
+    ],
+    [
+     36,
+     115
+    ],
+    [
+     44,
+     117
+    ],
+    [
+     64,
+     117
+    ],
+    [
+     68,
+     118
+    ],
+    [
+     84,
+     118
+    ],
+    [
+     88,
+     116
+    ],
+    [
+     92,
+     118
+    ],
+    [
+     96,
+     117
+    ],
+    [
+     128,
+     117
+    ],
+    [
+     136,
+     116
+    ],
+    [
+     144,
+     118
+    ],
+    [
+     164,
+     117
+    ],
+    [
+     168,
+     119
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     170,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     170,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que se pierde en la sombra lateral derecha; se excluye la sombra. Posible junta: confirmar en campo.",
+  "pixeles_validos": 34496,
+  "pixeles_fisura": 494,
+  "particion": "val",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T06-200",
+  "tramo": "T06",
+  "fila": 200,
+  "columna": 118,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     158,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     158,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     220
+    ],
+    [
+     120,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Control con sombras de la barandilla al otro borde del carril.",
+  "pixeles_validos": 31416,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T06-456",
+  "tramo": "T06",
+  "fila": 456,
+  "columna": 125,
+  "trazos": [
+   [
+    [
+     16,
+     89
+    ],
+    [
+     20,
+     89
+    ],
+    [
+     24,
+     84
+    ],
+    [
+     36,
+     85
+    ],
+    [
+     40,
+     84
+    ],
+    [
+     48,
+     87
+    ],
+    [
+     52,
+     87
+    ],
+    [
+     56,
+     84
+    ],
+    [
+     60,
+     87
+    ],
+    [
+     64,
+     85
+    ],
+    [
+     72,
+     87
+    ],
+    [
+     76,
+     84
+    ],
+    [
+     80,
+     84
+    ],
+    [
+     88,
+     91
+    ],
+    [
+     96,
+     87
+    ],
+    [
+     100,
+     87
+    ],
+    [
+     104,
+     84
+    ],
+    [
+     108,
+     87
+    ],
+    [
+     116,
+     84
+    ],
+    [
+     130,
+     85
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     167,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     167,
+     255
+    ]
+   ],
+   [
+    [
+     132,
+     72
+    ],
+    [
+     167,
+     74
+    ],
+    [
+     167,
+     112
+    ],
+    [
+     150,
+     108
+    ],
+    [
+     132,
+     92
+    ]
+   ],
+   [
+    [
+     120,
+     192
+    ],
+    [
+     256,
+     192
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     120,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que se pierde en una sombra vertical con una rama; se excluyen la sombra, la rama y una zona inferior derecha. Confirmar en campo.",
+  "pixeles_validos": 30453,
+  "pixeles_fisura": 433,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T06-1647",
+  "tramo": "T06",
+  "fila": 1647,
+  "columna": 196,
+  "trazos": [
+   [
+    [
+     25,
+     109
+    ],
+    [
+     28,
+     110
+    ],
+    [
+     32,
+     108
+    ],
+    [
+     36,
+     111
+    ],
+    [
+     40,
+     108
+    ],
+    [
+     52,
+     113
+    ],
+    [
+     60,
+     108
+    ],
+    [
+     68,
+     111
+    ],
+    [
+     72,
+     106
+    ],
+    [
+     76,
+     106
+    ],
+    [
+     84,
+     109
+    ],
+    [
+     92,
+     103
+    ],
+    [
+     104,
+     106
+    ],
+    [
+     108,
+     103
+    ],
+    [
+     116,
+     107
+    ],
+    [
+     124,
+     109
+    ],
+    [
+     132,
+     109
+    ],
+    [
+     140,
+     111
+    ],
+    [
+     144,
+     110
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     145,
+     0
+    ],
+    [
+     145,
+     92
+    ],
+    [
+     23,
+     92
+    ],
+    [
+     23,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   [
+    [
+     146,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     146,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal tenue que pasa junto a la pintura; se excluyen las sombras y la vegetación laterales. Posible junta: confirmar en campo.",
+  "pixeles_validos": 17934,
+  "pixeles_fisura": 467,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T06-2144",
+  "tramo": "T06",
+  "fila": 2144,
+  "columna": 189,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     150,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     150,
+     255
+    ]
+   ],
+   [
+    [
+     118,
+     96
+    ],
+    [
+     150,
+     96
+    ],
+    [
+     150,
+     120
+    ],
+    [
+     132,
+     116
+    ],
+    [
+     118,
+     106
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     92,
+     0
+    ],
+    [
+     92,
+     88
+    ],
+    [
+     0,
+     88
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen flores, sombras y una rama diagonal en la parte derecha.",
+  "pixeles_validos": 23774,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T06-4183",
+  "tramo": "T06",
+  "fila": 4183,
+  "columna": 134,
+  "trazos": [
+   [
+    [
+     86,
+     157
+    ],
+    [
+     96,
+     156
+    ],
+    [
+     106,
+     155
+    ],
+    [
+     116,
+     154
+    ],
+    [
+     126,
+     156
+    ],
+    [
+     136,
+     155
+    ],
+    [
+     146,
+     153
+    ],
+    [
+     156,
+     154
+    ],
+    [
+     166,
+     152
+    ],
+    [
+     174,
+     153
+    ],
+    [
+     210,
+     158
+    ],
+    [
+     220,
+     157
+    ],
+    [
+     230,
+     158
+    ],
+    [
+     240,
+     156
+    ],
+    [
+     249,
+     157
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     174,
+     0
+    ],
+    [
+     210,
+     0
+    ],
+    [
+     210,
+     255
+    ],
+    [
+     174,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     115
+    ],
+    [
+     85,
+     128
+    ],
+    [
+     92,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     188
+    ],
+    [
+     255,
+     188
+    ],
+    [
+     255,
+     226
+    ],
+    [
+     0,
+     226
+    ]
+   ]
+  ],
+  "nota": "Dos líneas próximas; se anota la superior y se excluye la franja de la inferior por baja visibilidad.",
+  "pixeles_validos": 28972,
+  "pixeles_fisura": 377,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T06-5020",
+  "tramo": "T06",
+  "fila": 5020,
+  "columna": 140,
+  "trazos": [
+   [
+    [
+     66,
+     147
+    ],
+    [
+     72,
+     145
+    ],
+    [
+     78,
+     147
+    ],
+    [
+     84,
+     148
+    ],
+    [
+     90,
+     149
+    ],
+    [
+     96,
+     149
+    ],
+    [
+     102,
+     148
+    ],
+    [
+     108,
+     150
+    ],
+    [
+     114,
+     149
+    ],
+    [
+     120,
+     149
+    ],
+    [
+     128,
+     149
+    ],
+    [
+     134,
+     150
+    ],
+    [
+     139,
+     151
+    ],
+    [
+     144,
+     150
+    ],
+    [
+     148,
+     151
+    ],
+    [
+     152,
+     151
+    ],
+    [
+     156,
+     151
+    ],
+    [
+     160,
+     151
+    ],
+    [
+     164,
+     152
+    ],
+    [
+     168,
+     152
+    ],
+    [
+     172,
+     154
+    ],
+    [
+     176,
+     154
+    ],
+    [
+     179,
+     155
+    ]
+   ],
+   [
+    [
+     139,
+     157
+    ],
+    [
+     144,
+     159
+    ],
+    [
+     148,
+     161
+    ],
+    [
+     152,
+     162
+    ],
+    [
+     156,
+     160
+    ],
+    [
+     160,
+     161
+    ],
+    [
+     164,
+     162
+    ],
+    [
+     168,
+     163
+    ],
+    [
+     172,
+     163
+    ],
+    [
+     176,
+     164
+    ],
+    [
+     179,
+     165
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     65,
+     0
+    ],
+    [
+     65,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   [
+    [
+     182,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     182,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal con una rama inferior oblicua; se excluyen la zona oscura izquierda y la franja derecha. Confirmar en campo.",
+  "pixeles_validos": 25984,
+  "pixeles_fisura": 534,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T06-5280",
+  "tramo": "T06",
+  "fila": 5280,
+  "columna": 136,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     0
+    ],
+    [
+     255,
+     145
+    ],
+    [
+     255,
+     223
+    ],
+    [
+     0,
+     108
+    ]
+   ],
+   [
+    [
+     181,
+     0
+    ],
+    [
+     222,
+     0
+    ],
+    [
+     222,
+     255
+    ],
+    [
+     181,
+     255
+    ]
+   ],
+   [
+    [
+     161,
+     161
+    ],
+    [
+     242,
+     161
+    ],
+    [
+     242,
+     255
+    ],
+    [
+     161,
+     255
+    ]
+   ]
+  ],
+  "nota": "Sombra oblicua intensa: se excluye su núcleo.",
+  "pixeles_validos": 19318,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T06-5944",
+  "tramo": "T06",
+  "fila": 5944,
+  "columna": 133,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     187,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     187,
+     255
+    ]
+   ],
+   [
+    [
+     154,
+     64
+    ],
+    [
+     170,
+     68
+    ],
+    [
+     222,
+     104
+    ],
+    [
+     226,
+     124
+    ],
+    [
+     208,
+     122
+    ],
+    [
+     154,
+     86
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra vertical derecha y una rama diagonal.",
+  "pixeles_validos": 37405,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T06-6200",
+  "tramo": "T06",
+  "fila": 6200,
+  "columna": 136,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     185,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     185,
+     255
+    ]
+   ],
+   [
+    [
+     158,
+     60
+    ],
+    [
+     176,
+     58
+    ],
+    [
+     186,
+     64
+    ],
+    [
+     186,
+     88
+    ],
+    [
+     172,
+     84
+    ],
+    [
+     158,
+     74
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen la sombra vertical y una rama de sombra.",
+  "pixeles_validos": 37237,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T06-6480",
+  "tramo": "T06",
+  "fila": 6480,
+  "columna": 138,
+  "trazos": [
+   [
+    [
+     15,
+     49
+    ],
+    [
+     21,
+     45
+    ],
+    [
+     27,
+     45
+    ],
+    [
+     32,
+     40
+    ],
+    [
+     39,
+     38
+    ],
+    [
+     45,
+     36
+    ],
+    [
+     51,
+     34
+    ],
+    [
+     59,
+     35
+    ],
+    [
+     68,
+     35
+    ],
+    [
+     72,
+     32
+    ],
+    [
+     80,
+     29
+    ],
+    [
+     85,
+     25
+    ],
+    [
+     94,
+     24
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     103,
+     22
+    ],
+    [
+     108,
+     24
+    ],
+    [
+     114,
+     24
+    ],
+    [
+     121,
+     20
+    ],
+    [
+     125,
+     21
+    ],
+    [
+     133,
+     22
+    ],
+    [
+     142,
+     22
+    ],
+    [
+     153,
+     21
+    ],
+    [
+     159,
+     22
+    ],
+    [
+     166,
+     21
+    ],
+    [
+     174,
+     23
+    ],
+    [
+     185,
+     24
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     186,
+     0
+    ],
+    [
+     221,
+     0
+    ],
+    [
+     221,
+     255
+    ],
+    [
+     186,
+     255
+    ]
+   ],
+   [
+    [
+     165,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     16
+    ],
+    [
+     165,
+     16
+    ]
+   ],
+   [
+    [
+     220,
+     12
+    ],
+    [
+     255,
+     12
+    ],
+    [
+     255,
+     39
+    ],
+    [
+     220,
+     39
+    ]
+   ],
+   [
+    [
+     159,
+     166
+    ],
+    [
+     190,
+     166
+    ],
+    [
+     190,
+     255
+    ],
+    [
+     159,
+     255
+    ]
+   ]
+  ],
+  "nota": "Trazo próximo al borde superior. Se aprecia el cruce con la pintura.",
+  "pixeles_validos": 39661,
+  "pixeles_fisura": 595,
+  "particion": "train",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T07-350",
+  "tramo": "T07",
+  "fila": 350,
+  "columna": 180,
+  "trazos": [
+   [
+    [
+     16,
+     126
+    ],
+    [
+     20,
+     129
+    ],
+    [
+     24,
+     130
+    ],
+    [
+     32,
+     129
+    ],
+    [
+     44,
+     131
+    ],
+    [
+     48,
+     134
+    ],
+    [
+     56,
+     135
+    ],
+    [
+     60,
+     135
+    ],
+    [
+     68,
+     131
+    ],
+    [
+     76,
+     134
+    ],
+    [
+     80,
+     134
+    ],
+    [
+     88,
+     131
+    ],
+    [
+     104,
+     133
+    ],
+    [
+     132,
+     139
+    ],
+    [
+     140,
+     139
+    ],
+    [
+     148,
+     145
+    ],
+    [
+     160,
+     146
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     161,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     161,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura discontinua y se pierde en una sombra lateral; se excluye la sombra. Posible junta: confirmar en campo.",
+  "pixeles_validos": 32480,
+  "pixeles_fisura": 507,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T07-1534",
+  "tramo": "T07",
+  "fila": 1534,
+  "columna": 180,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     160,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     197,
+     255
+    ],
+    [
+     197,
+     72
+    ],
+    [
+     163,
+     56
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento con pintura curva y tapa; se excluyen vegetación y sombras a la derecha.",
+  "pixeles_validos": 38181,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T07-1800",
+  "tramo": "T07",
+  "fila": 1800,
+  "columna": 175,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     184,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     184,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     24
+    ],
+    [
+     46,
+     24
+    ],
+    [
+     46,
+     124
+    ],
+    [
+     38,
+     124
+    ],
+    [
+     38,
+     216
+    ],
+    [
+     0,
+     216
+    ]
+   ]
+  ],
+  "nota": "Pavimento uniforme con pintura; se excluyen las sombras en el borde izquierdo y la vegetación derecha.",
+  "pixeles_validos": 32385,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T07-2210",
+  "tramo": "T07",
+  "fila": 2210,
+  "columna": 175,
+  "trazos": [
+   [
+    [
+     84,
+     121
+    ],
+    [
+     88,
+     121
+    ],
+    [
+     104,
+     125
+    ],
+    [
+     108,
+     119
+    ],
+    [
+     128,
+     121
+    ],
+    [
+     132,
+     120
+    ],
+    [
+     140,
+     122
+    ],
+    [
+     144,
+     120
+    ],
+    [
+     152,
+     119
+    ],
+    [
+     160,
+     123
+    ],
+    [
+     176,
+     120
+    ],
+    [
+     184,
+     123
+    ],
+    [
+     196,
+     124
+    ],
+    [
+     232,
+     120
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     45,
+     20
+    ],
+    [
+     58,
+     40
+    ],
+    [
+     74,
+     55
+    ],
+    [
+     78,
+     80
+    ],
+    [
+     80,
+     100
+    ],
+    [
+     80,
+     140
+    ],
+    [
+     74,
+     160
+    ],
+    [
+     62,
+     185
+    ],
+    [
+     55,
+     210
+    ],
+    [
+     45,
+     240
+    ],
+    [
+     40,
+     256
+    ],
+    [
+     0,
+     256
+    ]
+   ],
+   [
+    [
+     234,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     234,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal junto a vegetación lateral; se excluyen la vegetación izquierda y la sombra derecha. Posible junta: confirmar en campo.",
+  "pixeles_validos": 37125,
+  "pixeles_fisura": 521,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T07-2640",
+  "tramo": "T07",
+  "fila": 2640,
+  "columna": 164,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     174,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     174,
+     255
+    ]
+   ]
+  ],
+  "nota": "Vegetación en el margen y pavimento de distinta tonalidad.",
+  "pixeles_validos": 35392,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T07-3120",
+  "tramo": "T07",
+  "fila": 3120,
+  "columna": 152,
+  "trazos": [
+   [
+    [
+     16,
+     85
+    ],
+    [
+     24,
+     86
+    ],
+    [
+     31,
+     83
+    ],
+    [
+     38,
+     80
+    ],
+    [
+     42,
+     81
+    ],
+    [
+     46,
+     78
+    ],
+    [
+     54,
+     76
+    ],
+    [
+     61,
+     75
+    ],
+    [
+     65,
+     80
+    ],
+    [
+     72,
+     81
+    ],
+    [
+     81,
+     80
+    ],
+    [
+     89,
+     82
+    ],
+    [
+     94,
+     79
+    ],
+    [
+     98,
+     79
+    ],
+    [
+     107,
+     81
+    ],
+    [
+     122,
+     82
+    ],
+    [
+     130,
+     82
+    ],
+    [
+     136,
+     81
+    ],
+    [
+     148,
+     82
+    ],
+    [
+     152,
+     81
+    ],
+    [
+     156,
+     79
+    ],
+    [
+     163,
+     78
+    ],
+    [
+     169,
+     81
+    ],
+    [
+     177,
+     83
+    ],
+    [
+     192,
+     83
+    ],
+    [
+     202,
+     84
+    ],
+    [
+     207,
+     84
+    ],
+    [
+     214,
+     83
+    ],
+    [
+     222,
+     84
+    ],
+    [
+     230,
+     84
+    ],
+    [
+     238,
+     84
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     193,
+     60
+    ],
+    [
+     255,
+     60
+    ],
+    [
+     255,
+     113
+    ],
+    [
+     193,
+     113
+    ]
+   ],
+   [
+    [
+     218,
+     100
+    ],
+    [
+     255,
+     100
+    ],
+    [
+     255,
+     170
+    ],
+    [
+     218,
+     170
+    ]
+   ],
+   [
+    [
+     230,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     230,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura aparente sobre firme de dos tonos. Se excluye un cruce dudoso con una sombra.",
+  "pixeles_validos": 45254,
+  "pixeles_fisura": 612,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T07-3595",
+  "tramo": "T07",
+  "fila": 3595,
+  "columna": 134,
+  "trazos": [
+   [
+    [
+     16,
+     135
+    ],
+    [
+     20,
+     133
+    ],
+    [
+     24,
+     131
+    ],
+    [
+     28,
+     130
+    ],
+    [
+     32,
+     129
+    ],
+    [
+     36,
+     129
+    ],
+    [
+     40,
+     129
+    ],
+    [
+     44,
+     130
+    ],
+    [
+     48,
+     132
+    ],
+    [
+     52,
+     134
+    ],
+    [
+     56,
+     136
+    ],
+    [
+     64,
+     136
+    ],
+    [
+     68,
+     138
+    ],
+    [
+     76,
+     137
+    ],
+    [
+     84,
+     136
+    ],
+    [
+     88,
+     138
+    ],
+    [
+     96,
+     138
+    ],
+    [
+     100,
+     140
+    ],
+    [
+     104,
+     141
+    ],
+    [
+     108,
+     142
+    ],
+    [
+     112,
+     139
+    ],
+    [
+     116,
+     138
+    ],
+    [
+     120,
+     135
+    ],
+    [
+     140,
+     135
+    ],
+    [
+     144,
+     137
+    ],
+    [
+     148,
+     137
+    ],
+    [
+     152,
+     133
+    ],
+    [
+     156,
+     133
+    ],
+    [
+     164,
+     134
+    ],
+    [
+     172,
+     136
+    ],
+    [
+     180,
+     137
+    ],
+    [
+     188,
+     134
+    ],
+    [
+     192,
+     135
+    ],
+    [
+     200,
+     133
+    ],
+    [
+     204,
+     134
+    ],
+    [
+     206,
+     135
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     230,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     214,
+     255
+    ],
+    [
+     216,
+     160
+    ],
+    [
+     222,
+     120
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal irregular que cruza la pintura blanca y se pierde en la vegetación lateral; se excluye la franja derecha. Posible junta: confirmar en campo.",
+  "pixeles_validos": 45848,
+  "pixeles_fisura": 672,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T07-4104",
+  "tramo": "T07",
+  "fila": 4104,
+  "columna": 144,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     146,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     146,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluye la franja derecha con sombras y un arbusto.",
+  "pixeles_validos": 29120,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T07-4504",
+  "tramo": "T07",
+  "fila": 4504,
+  "columna": 154,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     229,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     229,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento limpio con pintura; se excluyen vegetación lateral y sombra derecha.",
+  "pixeles_validos": 47040,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T07-4934",
+  "tramo": "T07",
+  "fila": 4934,
+  "columna": 148,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     202,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     202,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento sin fractura aparente junto a vegetación.",
+  "pixeles_validos": 41596,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T07-5288",
+  "tramo": "T07",
+  "fila": 5288,
+  "columna": 134,
+  "trazos": [
+   [
+    [
+     64,
+     119
+    ],
+    [
+     72,
+     125
+    ],
+    [
+     76,
+     126
+    ],
+    [
+     80,
+     130
+    ],
+    [
+     88,
+     129
+    ],
+    [
+     96,
+     131
+    ],
+    [
+     116,
+     125
+    ],
+    [
+     124,
+     125
+    ],
+    [
+     132,
+     122
+    ],
+    [
+     144,
+     121
+    ],
+    [
+     152,
+     124
+    ],
+    [
+     156,
+     128
+    ],
+    [
+     160,
+     129
+    ],
+    [
+     168,
+     128
+    ],
+    [
+     172,
+     124
+    ],
+    [
+     176,
+     123
+    ],
+    [
+     188,
+     124
+    ],
+    [
+     192,
+     126
+    ],
+    [
+     198,
+     125
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     0
+    ],
+    [
+     68,
+     50
+    ],
+    [
+     0,
+     50
+    ]
+   ],
+   [
+    [
+     0,
+     105
+    ],
+    [
+     62,
+     105
+    ],
+    [
+     62,
+     150
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   [
+    [
+     220,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     200,
+     255
+    ],
+    [
+     200,
+     140
+    ],
+    [
+     220,
+     140
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que pasa junto a una tapa y se pierde en la vegetación lateral; se excluyen la tapa, la sombra y la vegetación. Confirmar en campo.",
+  "pixeles_validos": 38964,
+  "pixeles_fisura": 495,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T07-5760",
+  "tramo": "T07",
+  "fila": 5760,
+  "columna": 144,
+  "trazos": [
+   [
+    [
+     16,
+     69
+    ],
+    [
+     21,
+     71
+    ],
+    [
+     27,
+     72
+    ],
+    [
+     34,
+     74
+    ],
+    [
+     41,
+     71
+    ],
+    [
+     46,
+     67
+    ],
+    [
+     52,
+     66
+    ],
+    [
+     57,
+     67
+    ],
+    [
+     64,
+     65
+    ],
+    [
+     69,
+     65
+    ],
+    [
+     76,
+     66
+    ],
+    [
+     81,
+     65
+    ],
+    [
+     88,
+     64
+    ],
+    [
+     92,
+     63
+    ]
+   ],
+   [
+    [
+     39,
+     72
+    ],
+    [
+     45,
+     73
+    ],
+    [
+     51,
+     73
+    ],
+    [
+     56,
+     73
+    ]
+   ],
+   [
+    [
+     81,
+     71
+    ],
+    [
+     92,
+     72
+    ],
+    [
+     99,
+     71
+    ],
+    [
+     106,
+     70
+    ],
+    [
+     112,
+     69
+    ],
+    [
+     123,
+     67
+    ],
+    [
+     128,
+     66
+    ],
+    [
+     137,
+     67
+    ],
+    [
+     144,
+     65
+    ],
+    [
+     154,
+     63
+    ],
+    [
+     163,
+     63
+    ],
+    [
+     169,
+     61
+    ],
+    [
+     181,
+     61
+    ],
+    [
+     193,
+     61
+    ],
+    [
+     200,
+     58
+    ],
+    [
+     206,
+     56
+    ],
+    [
+     211,
+     51
+    ],
+    [
+     215,
+     50
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     216,
+     0
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     216,
+     255
+    ]
+   ],
+   [
+    [
+     50,
+     69
+    ],
+    [
+     80,
+     69
+    ],
+    [
+     80,
+     82
+    ],
+    [
+     50,
+     82
+    ]
+   ],
+   [
+    [
+     89,
+     58
+    ],
+    [
+     108,
+     58
+    ],
+    [
+     108,
+     66
+    ],
+    [
+     89,
+     66
+    ]
+   ]
+  ],
+  "nota": "Dos ramas visibles. Se dejan fuera los intervalos de continuidad incierta.",
+  "pixeles_validos": 44133,
+  "pixeles_fisura": 737,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T08-240",
+  "tramo": "T08",
+  "fila": 240,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     16,
+     62
+    ],
+    [
+     23,
+     64
+    ],
+    [
+     33,
+     64
+    ],
+    [
+     40,
+     64
+    ],
+    [
+     47,
+     63
+    ],
+    [
+     54,
+     63
+    ],
+    [
+     60,
+     61
+    ],
+    [
+     66,
+     61
+    ],
+    [
+     72,
+     60
+    ],
+    [
+     76,
+     61
+    ],
+    [
+     80,
+     61
+    ],
+    [
+     85,
+     63
+    ],
+    [
+     90,
+     63
+    ],
+    [
+     95,
+     61
+    ],
+    [
+     101,
+     60
+    ],
+    [
+     107,
+     61
+    ],
+    [
+     112,
+     58
+    ],
+    [
+     118,
+     57
+    ],
+    [
+     126,
+     55
+    ],
+    [
+     132,
+     55
+    ],
+    [
+     138,
+     56
+    ],
+    [
+     143,
+     56
+    ],
+    [
+     150,
+     54
+    ],
+    [
+     158,
+     53
+    ],
+    [
+     166,
+     54
+    ],
+    [
+     172,
+     52
+    ],
+    [
+     182,
+     51
+    ],
+    [
+     191,
+     51
+    ],
+    [
+     196,
+     49
+    ],
+    [
+     202,
+     51
+    ],
+    [
+     207,
+     50
+    ],
+    [
+     211,
+     47
+    ],
+    [
+     217,
+     46
+    ],
+    [
+     221,
+     43
+    ],
+    [
+     230,
+     43
+    ],
+    [
+     234,
+     41
+    ],
+    [
+     240,
+     43
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     0,
+     71
+    ],
+    [
+     42,
+     71
+    ],
+    [
+     42,
+     172
+    ],
+    [
+     0,
+     172
+    ]
+   ]
+  ],
+  "nota": "Trazo que cruza la pintura. Se excluye una franja vertical de tono incierto.",
+  "pixeles_validos": 47422,
+  "pixeles_fisura": 758,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T08-496",
+  "tramo": "T08",
+  "fila": 496,
+  "columna": 133,
+  "trazos": [
+   [
+    [
+     16,
+     92
+    ],
+    [
+     20,
+     91
+    ],
+    [
+     32,
+     92
+    ],
+    [
+     36,
+     90
+    ],
+    [
+     52,
+     95
+    ],
+    [
+     64,
+     90
+    ],
+    [
+     80,
+     91
+    ],
+    [
+     84,
+     89
+    ],
+    [
+     88,
+     89
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     96,
+     89
+    ],
+    [
+     104,
+     87
+    ],
+    [
+     108,
+     88
+    ],
+    [
+     120,
+     87
+    ],
+    [
+     128,
+     90
+    ],
+    [
+     140,
+     86
+    ],
+    [
+     144,
+     92
+    ],
+    [
+     148,
+     92
+    ],
+    [
+     156,
+     95
+    ],
+    [
+     168,
+     93
+    ],
+    [
+     172,
+     94
+    ],
+    [
+     196,
+     93
+    ],
+    [
+     208,
+     95
+    ],
+    [
+     220,
+     94
+    ],
+    [
+     224,
+     95
+    ],
+    [
+     228,
+     92
+    ],
+    [
+     239,
+     94
+    ]
+   ]
+  ],
+  "exclusiones": [],
+  "nota": "Fisura horizontal tenue a lo ancho del carril; sin sombras relevantes. Posible junta: confirmar en campo.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 785,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T08-960",
+  "tramo": "T08",
+  "fila": 960,
+  "columna": 140,
+  "trazos": [],
+  "exclusiones": [],
+  "nota": "Pintura y mancha aislada. Sin línea de fractura visible.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T08-1267",
+  "tramo": "T08",
+  "fila": 1267,
+  "columna": 146,
+  "trazos": [
+   [
+    [
+     16,
+     113
+    ],
+    [
+     20,
+     114
+    ],
+    [
+     24,
+     112
+    ],
+    [
+     28,
+     112
+    ],
+    [
+     40,
+     118
+    ],
+    [
+     48,
+     120
+    ],
+    [
+     52,
+     119
+    ],
+    [
+     60,
+     120
+    ],
+    [
+     64,
+     118
+    ],
+    [
+     68,
+     118
+    ],
+    [
+     72,
+     121
+    ],
+    [
+     76,
+     119
+    ],
+    [
+     80,
+     119
+    ],
+    [
+     88,
+     122
+    ],
+    [
+     104,
+     116
+    ],
+    [
+     108,
+     120
+    ],
+    [
+     112,
+     118
+    ],
+    [
+     120,
+     117
+    ],
+    [
+     140,
+     122
+    ],
+    [
+     144,
+     120
+    ],
+    [
+     148,
+     120
+    ],
+    [
+     150,
+     121
+    ],
+    [
+     158,
+     125
+    ],
+    [
+     166,
+     123
+    ],
+    [
+     174,
+     126
+    ],
+    [
+     182,
+     128
+    ],
+    [
+     190,
+     130
+    ],
+    [
+     198,
+     131
+    ],
+    [
+     206,
+     131
+    ],
+    [
+     214,
+     132
+    ],
+    [
+     222,
+     134
+    ],
+    [
+     230,
+     135
+    ],
+    [
+     238,
+     135
+    ]
+   ]
+  ],
+  "exclusiones": [],
+  "nota": "Fisura horizontal ondulada que cruza el carril; sin sombras relevantes. Posible junta: confirmar en campo.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 794,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T08-1625",
+  "tramo": "T08",
+  "fila": 1625,
+  "columna": 152,
+  "trazos": [
+   [
+    [
+     16,
+     132
+    ],
+    [
+     24,
+     134
+    ],
+    [
+     28,
+     132
+    ],
+    [
+     36,
+     133
+    ],
+    [
+     40,
+     128
+    ],
+    [
+     48,
+     127
+    ],
+    [
+     60,
+     131
+    ],
+    [
+     68,
+     129
+    ],
+    [
+     80,
+     129
+    ],
+    [
+     88,
+     132
+    ],
+    [
+     96,
+     132
+    ],
+    [
+     100,
+     130
+    ],
+    [
+     112,
+     133
+    ],
+    [
+     116,
+     131
+    ],
+    [
+     128,
+     130
+    ],
+    [
+     132,
+     135
+    ],
+    [
+     140,
+     136
+    ],
+    [
+     152,
+     132
+    ],
+    [
+     156,
+     134
+    ],
+    [
+     164,
+     130
+    ],
+    [
+     172,
+     131
+    ],
+    [
+     176,
+     130
+    ],
+    [
+     180,
+     134
+    ],
+    [
+     184,
+     134
+    ],
+    [
+     192,
+     131
+    ],
+    [
+     204,
+     129
+    ],
+    [
+     208,
+     130
+    ],
+    [
+     212,
+     134
+    ],
+    [
+     224,
+     135
+    ],
+    [
+     232,
+     130
+    ],
+    [
+     239,
+     129
+    ]
+   ]
+  ],
+  "exclusiones": [],
+  "nota": "Fisura horizontal larga y tenue a lo ancho del carril; sin sombras relevantes. Posible junta: confirmar en campo.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 808,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T08-2000",
+  "tramo": "T08",
+  "fila": 2000,
+  "columna": 156,
+  "trazos": [],
+  "exclusiones": [],
+  "nota": "Control de pavimento uniforme y bien iluminado.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T08-2344",
+  "tramo": "T08",
+  "fila": 2344,
+  "columna": 154,
+  "trazos": [],
+  "exclusiones": [],
+  "nota": "Pavimento uniforme con pintura discontinua; sin fisura visible.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T08-2775",
+  "tramo": "T08",
+  "fila": 2775,
+  "columna": 148,
+  "trazos": [
+   [
+    [
+     16,
+     150
+    ],
+    [
+     24,
+     149
+    ],
+    [
+     32,
+     148
+    ],
+    [
+     40,
+     147
+    ],
+    [
+     48,
+     148
+    ],
+    [
+     56,
+     149
+    ],
+    [
+     64,
+     150
+    ],
+    [
+     72,
+     150
+    ],
+    [
+     80,
+     150
+    ],
+    [
+     88,
+     149
+    ],
+    [
+     96,
+     150
+    ],
+    [
+     104,
+     151
+    ],
+    [
+     112,
+     151
+    ],
+    [
+     120,
+     150
+    ],
+    [
+     128,
+     150
+    ],
+    [
+     136,
+     150
+    ],
+    [
+     140,
+     151
+    ],
+    [
+     144,
+     152
+    ],
+    [
+     152,
+     153
+    ],
+    [
+     160,
+     153
+    ],
+    [
+     168,
+     154
+    ],
+    [
+     176,
+     155
+    ],
+    [
+     184,
+     154
+    ],
+    [
+     192,
+     154
+    ],
+    [
+     200,
+     153
+    ],
+    [
+     208,
+     153
+    ],
+    [
+     216,
+     152
+    ],
+    [
+     224,
+     153
+    ],
+    [
+     228,
+     152
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     230,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     230,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que pasa junto al extremo de la pintura blanca; se excluye la vegetación lateral derecha. Confirmar en campo.",
+  "pixeles_validos": 47936,
+  "pixeles_fisura": 682,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T08-3120",
+  "tramo": "T08",
+  "fila": 3120,
+  "columna": 144,
+  "trazos": [
+   [
+    [
+     16,
+     177
+    ],
+    [
+     23,
+     176
+    ],
+    [
+     28,
+     173
+    ],
+    [
+     36,
+     173
+    ],
+    [
+     41,
+     171
+    ],
+    [
+     47,
+     171
+    ],
+    [
+     55,
+     169
+    ],
+    [
+     59,
+     170
+    ],
+    [
+     66,
+     168
+    ],
+    [
+     72,
+     168
+    ],
+    [
+     78,
+     171
+    ],
+    [
+     83,
+     171
+    ],
+    [
+     91,
+     174
+    ],
+    [
+     97,
+     175
+    ],
+    [
+     104,
+     178
+    ],
+    [
+     112,
+     178
+    ],
+    [
+     120,
+     180
+    ],
+    [
+     126,
+     183
+    ],
+    [
+     134,
+     185
+    ],
+    [
+     140,
+     188
+    ],
+    [
+     144,
+     190
+    ],
+    [
+     149,
+     189
+    ],
+    [
+     157,
+     191
+    ],
+    [
+     166,
+     193
+    ],
+    [
+     174,
+     198
+    ],
+    [
+     183,
+     199
+    ],
+    [
+     189,
+     200
+    ],
+    [
+     197,
+     198
+    ],
+    [
+     206,
+     199
+    ],
+    [
+     213,
+     202
+    ],
+    [
+     221,
+     204
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     220,
+     180
+    ],
+    [
+     255,
+     180
+    ],
+    [
+     255,
+     255
+    ],
+    [
+     220,
+     255
+    ]
+   ]
+  ],
+  "nota": "Trazo oblicuo de contraste decreciente hacia la derecha.",
+  "pixeles_validos": 48976,
+  "pixeles_fisura": 718,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": true
+ },
+ {
+  "id": "T08-3424",
+  "tramo": "T08",
+  "fila": 3424,
+  "columna": 134,
+  "trazos": [],
+  "exclusiones": [],
+  "nota": "Pavimento uniforme con dos marcas blancas; sin fisura visible.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T08-3744",
+  "tramo": "T08",
+  "fila": 3744,
+  "columna": 144,
+  "trazos": [],
+  "exclusiones": [],
+  "nota": "Pavimento uniforme con pintura; sin fisura visible.",
+  "pixeles_validos": 50176,
+  "pixeles_fisura": 0,
+  "particion": "test",
+  "lote": "base",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-6756",
+  "tramo": "T01",
+  "fila": 6756,
+  "columna": 131,
+  "trazos": [
+   [
+    [
+     10,
+     50
+    ],
+    [
+     15,
+     50
+    ],
+    [
+     20,
+     49
+    ],
+    [
+     25,
+     51
+    ],
+    [
+     30,
+     53
+    ],
+    [
+     35,
+     52
+    ],
+    [
+     40,
+     52
+    ],
+    [
+     45,
+     52
+    ],
+    [
+     50,
+     52
+    ],
+    [
+     55,
+     52
+    ],
+    [
+     60,
+     52
+    ],
+    [
+     65,
+     51
+    ],
+    [
+     70,
+     52
+    ],
+    [
+     75,
+     52
+    ],
+    [
+     80,
+     51
+    ],
+    [
+     85,
+     50
+    ],
+    [
+     90,
+     51
+    ],
+    [
+     95,
+     52
+    ],
+    [
+     100,
+     51
+    ],
+    [
+     105,
+     51
+    ],
+    [
+     110,
+     51
+    ],
+    [
+     115,
+     52
+    ],
+    [
+     120,
+     52
+    ],
+    [
+     125,
+     52
+    ],
+    [
+     130,
+     51
+    ],
+    [
+     135,
+     51
+    ],
+    [
+     140,
+     50
+    ],
+    [
+     145,
+     50
+    ],
+    [
+     150,
+     50
+    ],
+    [
+     155,
+     50
+    ],
+    [
+     160,
+     50
+    ],
+    [
+     163,
+     50
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     167,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     167,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     70
+    ],
+    [
+     38,
+     70
+    ],
+    [
+     38,
+     150
+    ],
+    [
+     24,
+     150
+    ],
+    [
+     24,
+     180
+    ],
+    [
+     0,
+     180
+    ]
+   ],
+   [
+    [
+     30,
+     170
+    ],
+    [
+     140,
+     170
+    ],
+    [
+     146,
+     208
+    ],
+    [
+     118,
+     208
+    ],
+    [
+     92,
+     200
+    ],
+    [
+     58,
+     196
+    ],
+    [
+     26,
+     186
+    ]
+   ],
+   [
+    [
+     130,
+     198
+    ],
+    [
+     167,
+     198
+    ],
+    [
+     167,
+     240
+    ],
+    [
+     130,
+     240
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal superior junto a una sombra vertical; se excluyen la sombra y sus ramas. Posible junta: confirmar en campo.",
+  "pixeles_validos": 26786,
+  "pixeles_fisura": 479,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-17152",
+  "tramo": "T02",
+  "fila": 17152,
+  "columna": 130,
+  "trazos": [
+   [
+    [
+     7,
+     131
+    ],
+    [
+     12,
+     130
+    ],
+    [
+     17,
+     130
+    ],
+    [
+     22,
+     128
+    ],
+    [
+     27,
+     129
+    ],
+    [
+     32,
+     129
+    ],
+    [
+     37,
+     130
+    ],
+    [
+     42,
+     130
+    ],
+    [
+     47,
+     130
+    ],
+    [
+     52,
+     129
+    ],
+    [
+     57,
+     129
+    ],
+    [
+     62,
+     128
+    ],
+    [
+     67,
+     128
+    ],
+    [
+     72,
+     128
+    ],
+    [
+     77,
+     126
+    ],
+    [
+     82,
+     126
+    ],
+    [
+     87,
+     129
+    ],
+    [
+     92,
+     130
+    ],
+    [
+     97,
+     130
+    ],
+    [
+     102,
+     130
+    ],
+    [
+     107,
+     130
+    ],
+    [
+     112,
+     130
+    ],
+    [
+     117,
+     130
+    ],
+    [
+     122,
+     130
+    ],
+    [
+     127,
+     126
+    ],
+    [
+     132,
+     125
+    ],
+    [
+     137,
+     124
+    ],
+    [
+     142,
+     124
+    ],
+    [
+     147,
+     124
+    ],
+    [
+     152,
+     124
+    ],
+    [
+     155,
+     123
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     167,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     167,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura y termina en una sombra lateral; se excluye la franja derecha con sombra y vegetación. Posible junta: confirmar en campo.",
+  "pixeles_validos": 33824,
+  "pixeles_fisura": 461,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-13746",
+  "tramo": "T02",
+  "fila": 13746,
+  "columna": 131,
+  "trazos": [
+   [
+    [
+     11,
+     133
+    ],
+    [
+     16,
+     130
+    ],
+    [
+     21,
+     130
+    ],
+    [
+     26,
+     131
+    ],
+    [
+     31,
+     132
+    ],
+    [
+     36,
+     132
+    ],
+    [
+     41,
+     132
+    ],
+    [
+     46,
+     132
+    ],
+    [
+     51,
+     132
+    ],
+    [
+     56,
+     132
+    ],
+    [
+     61,
+     132
+    ],
+    [
+     66,
+     132
+    ],
+    [
+     71,
+     132
+    ],
+    [
+     76,
+     132
+    ],
+    [
+     81,
+     131
+    ],
+    [
+     86,
+     130
+    ],
+    [
+     91,
+     131
+    ],
+    [
+     96,
+     132
+    ],
+    [
+     101,
+     132
+    ],
+    [
+     106,
+     132
+    ],
+    [
+     111,
+     132
+    ],
+    [
+     116,
+     131
+    ],
+    [
+     121,
+     130
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     131,
+     128
+    ],
+    [
+     136,
+     130
+    ],
+    [
+     141,
+     126
+    ],
+    [
+     146,
+     126
+    ],
+    [
+     151,
+     126
+    ],
+    [
+     156,
+     126
+    ],
+    [
+     161,
+     129
+    ],
+    [
+     166,
+     129
+    ],
+    [
+     167,
+     129
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     170,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     170,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura y se pierde en la sombra lateral; se excluye el lateral derecho. Posible junta: confirmar en campo.",
+  "pixeles_validos": 34496,
+  "pixeles_fisura": 506,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-7500",
+  "tramo": "T01",
+  "fila": 7500,
+  "columna": 130,
+  "trazos": [
+   [
+    [
+     35,
+     130
+    ],
+    [
+     40,
+     130
+    ],
+    [
+     45,
+     128
+    ],
+    [
+     50,
+     128
+    ],
+    [
+     55,
+     128
+    ],
+    [
+     60,
+     128
+    ],
+    [
+     65,
+     127
+    ],
+    [
+     70,
+     126
+    ],
+    [
+     75,
+     127
+    ],
+    [
+     80,
+     128
+    ],
+    [
+     85,
+     127
+    ],
+    [
+     90,
+     126
+    ],
+    [
+     95,
+     124
+    ],
+    [
+     100,
+     125
+    ],
+    [
+     105,
+     126
+    ],
+    [
+     110,
+     128
+    ],
+    [
+     115,
+     129
+    ],
+    [
+     120,
+     130
+    ],
+    [
+     125,
+     129
+    ],
+    [
+     130,
+     128
+    ],
+    [
+     135,
+     128
+    ],
+    [
+     140,
+     129
+    ],
+    [
+     145,
+     130
+    ],
+    [
+     150,
+     130
+    ],
+    [
+     155,
+     130
+    ],
+    [
+     160,
+     130
+    ],
+    [
+     165,
+     130
+    ],
+    [
+     170,
+     130
+    ],
+    [
+     175,
+     130
+    ],
+    [
+     176,
+     130
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     165,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     165,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     148
+    ],
+    [
+     70,
+     148
+    ],
+    [
+     100,
+     192
+    ],
+    [
+     108,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal junto a vegetación y sombra en el borde inferior izquierdo; se excluyen sombra lateral y vegetación. Posible junta: confirmar en campo.",
+  "pixeles_validos": 26088,
+  "pixeles_fisura": 433,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-2624",
+  "tramo": "T02",
+  "fila": 2624,
+  "columna": 131,
+  "trazos": [
+   [
+    [
+     5,
+     172
+    ],
+    [
+     10,
+     172
+    ],
+    [
+     15,
+     172
+    ],
+    [
+     20,
+     172
+    ],
+    [
+     25,
+     171
+    ],
+    [
+     30,
+     171
+    ],
+    [
+     35,
+     171
+    ],
+    [
+     40,
+     170
+    ],
+    [
+     45,
+     170
+    ],
+    [
+     50,
+     168
+    ],
+    [
+     55,
+     166
+    ],
+    [
+     60,
+     164
+    ],
+    [
+     65,
+     164
+    ],
+    [
+     70,
+     166
+    ],
+    [
+     75,
+     166
+    ],
+    [
+     80,
+     166
+    ],
+    [
+     85,
+     164
+    ],
+    [
+     90,
+     163
+    ],
+    [
+     95,
+     161
+    ],
+    [
+     100,
+     160
+    ],
+    [
+     105,
+     160
+    ],
+    [
+     110,
+     160
+    ],
+    [
+     115,
+     161
+    ],
+    [
+     120,
+     160
+    ],
+    [
+     125,
+     160
+    ],
+    [
+     130,
+     159
+    ],
+    [
+     135,
+     158
+    ],
+    [
+     140,
+     158
+    ],
+    [
+     143,
+     158
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     167,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     167,
+     255
+    ]
+   ],
+   [
+    [
+     132,
+     140
+    ],
+    [
+     167,
+     140
+    ],
+    [
+     167,
+     155
+    ],
+    [
+     132,
+     155
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal en el tercio inferior junto a una rama de sombra; se excluyen sombra lateral y rama. Confirmar en campo.",
+  "pixeles_validos": 33264,
+  "pixeles_fisura": 427,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-15863",
+  "tramo": "T02",
+  "fila": 15863,
+  "columna": 130,
+  "trazos": [
+   [
+    [
+     7,
+     134
+    ],
+    [
+     12,
+     134
+    ],
+    [
+     17,
+     133
+    ],
+    [
+     22,
+     133
+    ],
+    [
+     27,
+     133
+    ],
+    [
+     32,
+     133
+    ],
+    [
+     37,
+     133
+    ],
+    [
+     42,
+     133
+    ],
+    [
+     47,
+     132
+    ],
+    [
+     52,
+     134
+    ],
+    [
+     57,
+     132
+    ],
+    [
+     62,
+     130
+    ],
+    [
+     67,
+     129
+    ],
+    [
+     72,
+     130
+    ],
+    [
+     77,
+     130
+    ],
+    [
+     82,
+     128
+    ],
+    [
+     87,
+     126
+    ],
+    [
+     92,
+     126
+    ],
+    [
+     97,
+     126
+    ],
+    [
+     102,
+     126
+    ],
+    [
+     107,
+     124
+    ],
+    [
+     112,
+     122
+    ],
+    [
+     117,
+     121
+    ],
+    [
+     122,
+     120
+    ],
+    [
+     127,
+     120
+    ],
+    [
+     132,
+     120
+    ],
+    [
+     137,
+     121
+    ],
+    [
+     142,
+     122
+    ],
+    [
+     147,
+     122
+    ],
+    [
+     152,
+     122
+    ],
+    [
+     157,
+     123
+    ],
+    [
+     162,
+     124
+    ],
+    [
+     167,
+     125
+    ],
+    [
+     169,
+     126
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     171,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     171,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura y se pierde en la sombra lateral; se excluye la sombra derecha. Posible junta: confirmar en campo.",
+  "pixeles_validos": 34720,
+  "pixeles_fisura": 515,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-3365",
+  "tramo": "T02",
+  "fila": 3365,
+  "columna": 130,
+  "trazos": [
+   [
+    [
+     12,
+     132
+    ],
+    [
+     17,
+     132
+    ],
+    [
+     22,
+     130
+    ],
+    [
+     27,
+     129
+    ],
+    [
+     32,
+     129
+    ],
+    [
+     37,
+     130
+    ],
+    [
+     42,
+     130
+    ],
+    [
+     47,
+     129
+    ],
+    [
+     52,
+     129
+    ],
+    [
+     57,
+     130
+    ],
+    [
+     62,
+     130
+    ],
+    [
+     67,
+     130
+    ],
+    [
+     72,
+     129
+    ],
+    [
+     77,
+     130
+    ],
+    [
+     82,
+     129
+    ],
+    [
+     87,
+     127
+    ],
+    [
+     92,
+     126
+    ],
+    [
+     97,
+     124
+    ],
+    [
+     102,
+     124
+    ],
+    [
+     107,
+     124
+    ],
+    [
+     112,
+     124
+    ],
+    [
+     117,
+     124
+    ],
+    [
+     122,
+     124
+    ],
+    [
+     127,
+     124
+    ],
+    [
+     132,
+     124
+    ],
+    [
+     137,
+     126
+    ],
+    [
+     142,
+     127
+    ],
+    [
+     147,
+     129
+    ],
+    [
+     152,
+     129
+    ],
+    [
+     157,
+     130
+    ],
+    [
+     162,
+     130
+    ],
+    [
+     167,
+     130
+    ],
+    [
+     172,
+     130
+    ],
+    [
+     175,
+     130
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     67,
+     0
+    ],
+    [
+     67,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   [
+    [
+     170,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     170,
+     255
+    ]
+   ],
+   [
+    [
+     134,
+     148
+    ],
+    [
+     178,
+     148
+    ],
+    [
+     178,
+     225
+    ],
+    [
+     140,
+     225
+    ],
+    [
+     134,
+     200
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal entre dos franjas de sombra; se excluyen laterales y una rama inferior. Posible junta: confirmar en campo.",
+  "pixeles_validos": 20118,
+  "pixeles_fisura": 334,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-5099",
+  "tramo": "T01",
+  "fila": 5099,
+  "columna": 134,
+  "trazos": [
+   [
+    [
+     16,
+     128
+    ],
+    [
+     21,
+     128
+    ],
+    [
+     26,
+     127
+    ],
+    [
+     31,
+     128
+    ],
+    [
+     36,
+     128
+    ],
+    [
+     41,
+     126
+    ],
+    [
+     46,
+     126
+    ],
+    [
+     51,
+     126
+    ],
+    [
+     56,
+     126
+    ],
+    [
+     61,
+     128
+    ],
+    [
+     66,
+     128
+    ],
+    [
+     71,
+     130
+    ],
+    [
+     76,
+     130
+    ],
+    [
+     81,
+     131
+    ],
+    [
+     86,
+     131
+    ],
+    [
+     91,
+     130
+    ],
+    [
+     96,
+     130
+    ],
+    [
+     101,
+     130
+    ],
+    [
+     106,
+     130
+    ],
+    [
+     111,
+     130
+    ],
+    [
+     116,
+     130
+    ],
+    [
+     121,
+     130
+    ],
+    [
+     126,
+     130
+    ],
+    [
+     131,
+     130
+    ],
+    [
+     132,
+     130
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     150,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     150,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que cruza la pintura y se pierde en la sombra lateral; se excluye el lateral derecho. Posible junta: confirmar en campo.",
+  "pixeles_validos": 30016,
+  "pixeles_fisura": 374,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-5882",
+  "tramo": "T01",
+  "fila": 5882,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     18,
+     128
+    ],
+    [
+     23,
+     126
+    ],
+    [
+     28,
+     126
+    ],
+    [
+     33,
+     127
+    ],
+    [
+     38,
+     128
+    ],
+    [
+     43,
+     128
+    ],
+    [
+     48,
+     130
+    ],
+    [
+     53,
+     130
+    ],
+    [
+     58,
+     130
+    ],
+    [
+     63,
+     131
+    ],
+    [
+     68,
+     131
+    ],
+    [
+     73,
+     132
+    ],
+    [
+     78,
+     131
+    ],
+    [
+     83,
+     130
+    ],
+    [
+     88,
+     128
+    ],
+    [
+     93,
+     127
+    ],
+    [
+     98,
+     126
+    ],
+    [
+     103,
+     126
+    ],
+    [
+     108,
+     128
+    ],
+    [
+     113,
+     128
+    ],
+    [
+     118,
+     129
+    ],
+    [
+     123,
+     128
+    ],
+    [
+     128,
+     130
+    ],
+    [
+     133,
+     130
+    ],
+    [
+     138,
+     130
+    ],
+    [
+     143,
+     130
+    ],
+    [
+     148,
+     130
+    ],
+    [
+     153,
+     130
+    ],
+    [
+     158,
+     129
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     159,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     159,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     85
+    ],
+    [
+     0,
+     85
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal junto a vegetación y sombra lateral; se excluyen borde izquierdo y sombra derecha. Posible junta: confirmar en campo.",
+  "pixeles_validos": 30982,
+  "pixeles_fisura": 468,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-12330",
+  "tramo": "T02",
+  "fila": 12330,
+  "columna": 130,
+  "trazos": [
+   [
+    [
+     14,
+     132
+    ],
+    [
+     19,
+     132
+    ],
+    [
+     24,
+     132
+    ],
+    [
+     29,
+     132
+    ],
+    [
+     34,
+     132
+    ],
+    [
+     39,
+     132
+    ],
+    [
+     44,
+     133
+    ],
+    [
+     49,
+     134
+    ],
+    [
+     54,
+     132
+    ],
+    [
+     59,
+     132
+    ],
+    [
+     64,
+     131
+    ],
+    [
+     69,
+     130
+    ],
+    [
+     74,
+     130
+    ],
+    [
+     79,
+     130
+    ],
+    [
+     84,
+     128
+    ],
+    [
+     89,
+     131
+    ],
+    [
+     94,
+     129
+    ],
+    [
+     99,
+     128
+    ],
+    [
+     104,
+     127
+    ],
+    [
+     109,
+     128
+    ],
+    [
+     114,
+     128
+    ],
+    [
+     119,
+     127
+    ],
+    [
+     124,
+     126
+    ],
+    [
+     129,
+     126
+    ],
+    [
+     134,
+     124
+    ],
+    [
+     139,
+     122
+    ],
+    [
+     144,
+     122
+    ],
+    [
+     149,
+     122
+    ],
+    [
+     154,
+     124
+    ],
+    [
+     159,
+     125
+    ],
+    [
+     160,
+     125
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     172,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     172,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que se pierde en la sombra lateral; se excluye el lateral derecho. Posible junta: confirmar en campo.",
+  "pixeles_validos": 34944,
+  "pixeles_fisura": 488,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-10066",
+  "tramo": "T02",
+  "fila": 10066,
+  "columna": 142,
+  "trazos": [
+   [
+    [
+     11,
+     119
+    ],
+    [
+     16,
+     120
+    ],
+    [
+     21,
+     120
+    ],
+    [
+     26,
+     121
+    ],
+    [
+     31,
+     122
+    ],
+    [
+     36,
+     121
+    ],
+    [
+     41,
+     122
+    ],
+    [
+     46,
+     125
+    ],
+    [
+     51,
+     126
+    ],
+    [
+     56,
+     128
+    ],
+    [
+     61,
+     128
+    ],
+    [
+     66,
+     128
+    ],
+    [
+     71,
+     129
+    ],
+    [
+     76,
+     131
+    ],
+    [
+     81,
+     132
+    ],
+    [
+     86,
+     133
+    ],
+    [
+     91,
+     134
+    ],
+    [
+     96,
+     133
+    ],
+    [
+     101,
+     132
+    ],
+    [
+     106,
+     129
+    ],
+    [
+     111,
+     128
+    ],
+    [
+     116,
+     128
+    ],
+    [
+     121,
+     129
+    ],
+    [
+     126,
+     130
+    ],
+    [
+     131,
+     130
+    ],
+    [
+     136,
+     132
+    ],
+    [
+     141,
+     132
+    ],
+    [
+     146,
+     132
+    ],
+    [
+     151,
+     134
+    ],
+    [
+     156,
+     136
+    ],
+    [
+     157,
+     136
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     178,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     178,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal sobre pintura de bicicleta y flecha; se excluye la sombra lateral derecha. Posible junta: confirmar en campo.",
+  "pixeles_validos": 36288,
+  "pixeles_fisura": 489,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-11898",
+  "tramo": "T02",
+  "fila": 11898,
+  "columna": 132,
+  "trazos": [
+   [
+    [
+     7,
+     130
+    ],
+    [
+     12,
+     130
+    ],
+    [
+     17,
+     131
+    ],
+    [
+     22,
+     131
+    ],
+    [
+     27,
+     131
+    ],
+    [
+     32,
+     131
+    ],
+    [
+     37,
+     132
+    ],
+    [
+     42,
+     131
+    ],
+    [
+     47,
+     130
+    ],
+    [
+     52,
+     129
+    ],
+    [
+     57,
+     127
+    ],
+    [
+     62,
+     126
+    ],
+    [
+     67,
+     126
+    ],
+    [
+     72,
+     126
+    ],
+    [
+     77,
+     128
+    ],
+    [
+     82,
+     128
+    ],
+    [
+     87,
+     126
+    ],
+    [
+     92,
+     125
+    ],
+    [
+     97,
+     125
+    ],
+    [
+     102,
+     124
+    ],
+    [
+     107,
+     124
+    ],
+    [
+     112,
+     124
+    ],
+    [
+     117,
+     124
+    ],
+    [
+     122,
+     125
+    ],
+    [
+     127,
+     125
+    ],
+    [
+     132,
+     126
+    ],
+    [
+     137,
+     126
+    ],
+    [
+     142,
+     130
+    ],
+    [
+     147,
+     132
+    ],
+    [
+     149,
+     134
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     169,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     169,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal que se pierde en la sombra lateral; se excluye el lateral derecho. Posible junta: confirmar en campo.",
+  "pixeles_validos": 34272,
+  "pixeles_fisura": 451,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-477",
+  "tramo": "T01",
+  "fila": 477,
+  "columna": 142,
+  "trazos": [
+   [
+    [
+     23,
+     128
+    ],
+    [
+     28,
+     130
+    ],
+    [
+     33,
+     129
+    ],
+    [
+     38,
+     128
+    ],
+    [
+     43,
+     128
+    ],
+    [
+     48,
+     130
+    ],
+    [
+     53,
+     130
+    ],
+    [
+     58,
+     130
+    ],
+    [
+     63,
+     129
+    ],
+    [
+     68,
+     128
+    ],
+    [
+     73,
+     128
+    ],
+    [
+     78,
+     128
+    ],
+    [
+     83,
+     130
+    ],
+    [
+     88,
+     130
+    ],
+    [
+     93,
+     130
+    ],
+    [
+     98,
+     130
+    ],
+    [
+     103,
+     129
+    ],
+    [
+     108,
+     130
+    ],
+    [
+     113,
+     130
+    ],
+    [
+     118,
+     130
+    ],
+    [
+     123,
+     130
+    ],
+    [
+     128,
+     130
+    ],
+    [
+     133,
+     130
+    ],
+    [
+     138,
+     128
+    ],
+    [
+     143,
+     128
+    ],
+    [
+     148,
+     128
+    ],
+    [
+     153,
+     130
+    ],
+    [
+     158,
+     129
+    ],
+    [
+     161,
+     129
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     151,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     151,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     35,
+     0
+    ],
+    [
+     35,
+     30
+    ],
+    [
+     28,
+     80
+    ],
+    [
+     24,
+     110
+    ],
+    [
+     0,
+     110
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal junto a vegetación izquierda y sombra vertical derecha; se excluyen ambas. Posible junta: confirmar en campo.",
+  "pixeles_validos": 28791,
+  "pixeles_fisura": 417,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-7778",
+  "tramo": "T02",
+  "fila": 7778,
+  "columna": 126,
+  "trazos": [
+   [
+    [
+     69,
+     122
+    ],
+    [
+     74,
+     123
+    ],
+    [
+     79,
+     124
+    ],
+    [
+     84,
+     124
+    ],
+    [
+     89,
+     124
+    ],
+    [
+     94,
+     124
+    ],
+    [
+     99,
+     124
+    ],
+    [
+     104,
+     124
+    ],
+    [
+     109,
+     124
+    ],
+    [
+     114,
+     124
+    ],
+    [
+     119,
+     124
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     129,
+     124
+    ],
+    [
+     134,
+     124
+    ],
+    [
+     139,
+     127
+    ],
+    [
+     144,
+     130
+    ],
+    [
+     149,
+     132
+    ],
+    [
+     154,
+     132
+    ],
+    [
+     159,
+     132
+    ],
+    [
+     164,
+     132
+    ],
+    [
+     169,
+     132
+    ],
+    [
+     174,
+     134
+    ],
+    [
+     179,
+     133
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     178,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     178,
+     255
+    ]
+   ],
+   [
+    [
+     140,
+     72
+    ],
+    [
+     180,
+     72
+    ],
+    [
+     180,
+     114
+    ],
+    [
+     160,
+     108
+    ],
+    [
+     140,
+     94
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal inferior con una sombra diagonal superior; se excluyen la sombra diagonal y el lateral derecho. Posible junta: confirmar en campo.",
+  "pixeles_validos": 34992,
+  "pixeles_fisura": 356,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-10512",
+  "tramo": "T02",
+  "fila": 10512,
+  "columna": 128,
+  "trazos": [
+   [
+    [
+     17,
+     212
+    ],
+    [
+     22,
+     212
+    ],
+    [
+     27,
+     212
+    ],
+    [
+     32,
+     212
+    ],
+    [
+     37,
+     212
+    ],
+    [
+     42,
+     212
+    ],
+    [
+     47,
+     212
+    ],
+    [
+     52,
+     212
+    ],
+    [
+     57,
+     212
+    ],
+    [
+     62,
+     212
+    ],
+    [
+     67,
+     214
+    ],
+    [
+     72,
+     214
+    ],
+    [
+     77,
+     216
+    ],
+    [
+     82,
+     216
+    ],
+    [
+     87,
+     216
+    ],
+    [
+     92,
+     217
+    ],
+    [
+     97,
+     220
+    ],
+    [
+     102,
+     222
+    ],
+    [
+     107,
+     224
+    ],
+    [
+     112,
+     224
+    ],
+    [
+     117,
+     224
+    ],
+    [
+     121,
+     224
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     168,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     168,
+     255
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal inferior que cruza la pintura y se pierde en la sombra lateral; se excluye el lateral derecho. Confirmar en campo.",
+  "pixeles_validos": 34048,
+  "pixeles_fisura": 345,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-3632",
+  "tramo": "T01",
+  "fila": 3632,
+  "columna": 185,
+  "trazos": [
+   [
+    [
+     16,
+     49
+    ],
+    [
+     20,
+     50
+    ],
+    [
+     24,
+     49
+    ],
+    [
+     28,
+     43
+    ],
+    [
+     32,
+     41
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     44,
+     48
+    ],
+    [
+     48,
+     45
+    ],
+    [
+     52,
+     49
+    ],
+    [
+     60,
+     49
+    ],
+    [
+     68,
+     51
+    ],
+    [
+     72,
+     49
+    ],
+    [
+     76,
+     52
+    ],
+    [
+     84,
+     49
+    ],
+    [
+     88,
+     50
+    ],
+    [
+     100,
+     49
+    ],
+    [
+     104,
+     52
+    ],
+    [
+     108,
+     52
+    ],
+    [
+     112,
+     45
+    ],
+    [
+     116,
+     41
+    ],
+    [
+     132,
+     38
+    ]
+   ]
+  ],
+  "exclusiones": [
+   [
+    [
+     143,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     143,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     72
+    ],
+    [
+     130,
+     72
+    ],
+    [
+     145,
+     95
+    ],
+    [
+     145,
+     160
+    ],
+    [
+     0,
+     160
+    ]
+   ]
+  ],
+  "nota": "Fisura horizontal superior junto a una sombra horizontal ancha; se excluyen la sombra y el lateral derecho. Posible junta: confirmar en campo.",
+  "pixeles_validos": 17261,
+  "pixeles_fisura": 463,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-12656",
+  "tramo": "T02",
+  "fila": 12656,
+  "columna": 131,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     164,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     164,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     150
+    ],
+    [
+     256,
+     150
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento con pintura y una tapa; se excluyen la tapa, la estructura inferior y el lateral derecho. Sin fisura visible.",
+  "pixeles_validos": 19832,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-2928",
+  "tramo": "T01",
+  "fila": 2928,
+  "columna": 188,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     138,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     138,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     200
+    ],
+    [
+     256,
+     200
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento con pintura y un bordillo curvo claro; se excluyen el lateral derecho, el bordillo inferior y la vegetación izquierda. Sin fisura visible.",
+  "pixeles_validos": 21160,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T02-2064",
+  "tramo": "T02",
+  "fila": 2064,
+  "columna": 130,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     173,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     173,
+     255
+    ]
+   ],
+   [
+    [
+     50,
+     115
+    ],
+    [
+     145,
+     115
+    ],
+    [
+     145,
+     225
+    ],
+    [
+     50,
+     225
+    ]
+   ]
+  ],
+  "nota": "Pavimento con pintura y una tapa metálica; se excluyen la tapa y el lateral derecho. Sin fisura visible.",
+  "pixeles_validos": 24512,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ },
+ {
+  "id": "T01-5424",
+  "tramo": "T01",
+  "fila": 5424,
+  "columna": 135,
+  "trazos": [],
+  "exclusiones": [
+   [
+    [
+     158,
+     0
+    ],
+    [
+     256,
+     0
+    ],
+    [
+     256,
+     255
+    ],
+    [
+     158,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     150
+    ],
+    [
+     158,
+     150
+    ],
+    [
+     158,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     255
+    ],
+    [
+     0,
+     255
+    ]
+   ]
+  ],
+  "nota": "Pavimento con pintura entre sombras; se excluyen la sombra lateral derecha y la inferior izquierda. Sin fisura visible.",
+  "pixeles_validos": 18358,
+  "pixeles_fisura": 0,
+  "particion": "train",
+  "lote": "activo",
+  "recortar_al_firme": false
+ }
+]
