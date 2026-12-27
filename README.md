@@ -1,6 +1,6 @@
 # Odiel · Taller de segmentación de fisuras
 
-**[Descargar el taller completo en ZIP (277 MB)](https://github.com/andgosds/odiel-practico/releases/download/v1.0.0/Odiel-practico.zip)** · Incluye los dos cuadernos ejecutados, las versiones de lectura, las imágenes, las 99 anotaciones y los pesos. Inicia sesión en GitHub con la cuenta invitada para descargarlo.
+**[Descargar el taller completo en ZIP (277 MB)](https://github.com/andgosds/odiel-practico/releases/download/v1.0.0/Odiel-practico.zip)** · Incluye los dos cuadernos ejecutados, las versiones de lectura, las imágenes, las 99 anotaciones y los pesos. Puedes descargarlo sin cuenta de GitHub.
 
 ![Evolución del Dice y del error de longitud en los 23 recortes de prueba](resultados/mejora.png)
 
